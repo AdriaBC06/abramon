@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --fondo: light-dark(#f7f8fb, #12141a); --tarjeta: light-dark(#ffffff, #1b1e26);
+  --texto: light-dark(#14161c, #f2f3f6); --suave: light-dark(#555b68, #b3b8c4); --borde: light-dark(#e3e6ec, #2a2e38);
+  --acento: light-dark(#c62f3c, #ff6b6b); --serie: light-dark(#257de0, #338ced); --rejilla: light-dark(#e1e0d9, #2c2c2a); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: inherit; }
+.cab { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding: 14px 24px;
+  background: linear-gradient(135deg, #c62f3c, #7b2bd0); color: #fff; }
+.marca { font-weight: 800; font-size: 20px; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav a { text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: 15px; }
+nav a:hover, nav a[aria-current] { background: rgba(255,255,255,.18); }
+main { max-width: 1000px; margin: 0 auto; padding: 32px 24px 64px; }
+.portada { text-align: center; padding: 24px 0 8px; }
+.portada h1 { font-size: clamp(32px, 6vw, 50px); margin: 0 0 8px; letter-spacing: -0.02em; }
+.portada p { color: var(--suave); max-width: 640px; margin: 0 auto 16px; font-size: 19px; }
+h1 { font-size: 32px; margin: 0 0 8px; } h2 { font-size: 22px; margin: 40px 0 10px; }
+p { margin: 0 0 14px; } .suave { color: var(--suave); }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; padding: 20px; text-decoration: none; display: block; }
+a.tarjeta:hover { border-color: var(--serie); }
+.tarjeta h3 { margin: 0 0 6px; font-size: 18px; } .tarjeta p { margin: 0; color: var(--suave); font-size: 15px; }
+.pronto { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--acento); font-weight: 600; }
+code { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 6px; padding: 1px 6px; font-size: 15px; }
+ul { padding-left: 20px; } li { margin: 4px 0; }
+.aviso { background: var(--tarjeta); border: 1px dashed var(--borde); border-radius: 12px; padding: 16px 20px; color: var(--suave); }
+footer { border-top: 1px solid var(--borde); color: var(--suave); font-size: 14px; text-align: center; padding: 24px; }
+@media (max-width: 700px) { main { padding: 24px 16px 48px; } }
