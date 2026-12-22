@@ -7,12 +7,13 @@
   const pct = p => (p >= 99.95 ? "100" : p >= 10 ? p.toFixed(0) : p >= 1 ? p.toFixed(1) : p.toFixed(2)).replace(".", ",") + " %";
   const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch { /* sin almacenamiento */ } };
   const leer = k => { try { return localStorage.getItem(k); } catch { return null; } };
+  const ESP = { h: "Historia", e: "Evento" };
   const RAR = ["Común", "Poco común", "Raro", "Ultra raro", "Alfa"];
   const BOLA = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle class="w" cx="12" cy="12" r="10" fill="none"/><path class="r" d="M2 12a10 10 0 0 1 20 0z"/><g fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h7m6 0h7"/><circle cx="12" cy="12" r="3"/></g></svg>';
 
   let D;
   try {
-    const r = await fetch("datos/pokedex.json?v=64d68374");
+    const r = await fetch("datos/pokedex.json?v=4c6e7ad5");
     if (!r.ok) throw 0;
     D = await r.json();
   } catch {
@@ -82,8 +83,8 @@
     return l;
   }
   function tarjeta({ e, c, r, d }) {
-    const cl = ["pk", lotengo(e) && "si", !c && !e.blk && reg.total && "no", e.blk && "blk", abierta === e && "act"].filter(Boolean).join(" ");
-    const ex = d !== undefined ? pct(d) : r !== undefined ? (r >= 10 ? RAR[r - 10] + ", Poké Snack" : RAR[r]) : e.blk || "";
+    const cl = ["pk", lotengo(e) && "si", !c && !e.blk && reg.total && "no", e.esp ? "esp" : e.blk && "blk", abierta === e && "act"].filter(Boolean).join(" ");
+    const ex = d !== undefined ? pct(d) : r !== undefined ? (r >= 10 ? RAR[r - 10] + ", Poké Snack" : RAR[r]) : e.esp ? ESP[e.esp] : e.blk || "";
     return `<div class="${cl}" data-c="${e.c}"><button class="bola" type="button" aria-pressed="${lotengo(e)}" aria-label="Tengo a ${esc(e.nom)}">${BOLA}</button>`
       + `<a href="#${reg.id}/${e.c}"><span class="nu">${String(e.n).padStart(4, "0")}</span><span class="sp" data-sp="${e.i}"></span><span class="no2">${esc(e.m)}</span>`
       + (e.m2 ? `<span class="fo">${esc(e.m2)}</span>` : "") + (ex ? `<span class="ex">${esc(ex)}</span>` : "")
@@ -143,6 +144,7 @@
   const evoTxt = (t, s) => esc(t) + (s >= 0 ? `, en: ${C[s].slice(0, 5).map(v => esc(B[v][0])).join(", ")}${C[s].length > 5 ? ` y ${C[s].length - 5} biomas más` : ""}` : "");
   function regiones(e) {
     const r = cuentaEn[e.k];
+    if (e.esp) return `<p>No hace falta para el 100 % de los logros: ${esc(e.m)} cuenta por encima.</p>`;
     if (e.blk) return '<p>Cuenta por encima del 100 % de los logros. Hoy no se puede conseguir: llegará más adelante.</p>';
     return `<div class="regsf"><span>Nacional</span>${r ? `<span>${esc(r.nombre)}</span>` : ""}` + (e.f && e.f !== "whitestriped" ? `<span class="no">★ ${esc({ alola: "Alola", galar: "Galar", hisui: "Hisui", paldea: "Paldea" }[e.f])}: no cuenta</span>` : "") + "</div>"
       + (e.f ? `<p class="suave">Registrar esta forma registra la especie ${esc(e.m)}. Si ya tenías la otra, no suma dos veces.</p>` : "");
@@ -154,12 +156,12 @@
     const nom = ["PS", "Ataque", "Defensa", "At. esp.", "Def. esp.", "Velocidad"], ml = e.ml;
     z.innerHTML = `<div class="top"><div class="marco"><span class="sp" data-sp="${e.i}"></span></div><div><span class="suave">N.º ${String(e.n).padStart(4, "0")}</span><h2 tabindex="-1">${esc(e.nom)}</h2><div class="tipos">${e.t.map(t => `<span class="tipo t-${t}">${esc(D.tipos[t])}</span>`).join("")}</div>`
       + `<button type="button" class="boton marcar" aria-pressed="${lotengo(e)}">${lotengo(e) ? "Lo tienes" : "Marcar como capturado"}</button></div><button type="button" class="cerrar" aria-label="Cerrar la ficha">×</button></div><div class="cu">`
-      + (e.blk ? `<div class="aviso oro"><b>${esc(e.blk)}.</b> Bloqueado de momento: no aparece ni se puede conseguir en el servidor.</div>` : "")
+      + (e.esp ? `<div class="aviso oro"><b>${ESP[e.esp]}.</b> ${e.esp === "h" ? "Se ha dado en la historia del servidor." : "Se dio en un evento del servidor."}</div>` : e.blk ? `<div class="aviso oro"><b>${esc(e.blk)}.</b> Bloqueado de momento: no aparece ni se puede conseguir en el servidor.</div>` : "")
       + (e.igual ? `<p class="aviso">Por fuera es igual que ${esc(e.m)}. Cambia en qué evoluciona: guarda su origen.</p>` : "")
       + (e.dt ? `<p>${esc(e.dt)}</p>` : "")
       + "<h3>Dónde encontrarlo</h3>"
       + (e.co.length ? `<ul>${e.co.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "")
-      + (N.length ? bloque("", N, true) : e.blk ? "" : "<p>No aparece salvaje por su cuenta" + (S.length || A.length ? " (mira abajo)." : e.pr.length ? ": se consigue evolucionando." : ".") + "</p>")
+      + (N.length ? bloque("", N, true) : e.blk && !e.esp ? "<p>Hoy no aparece.</p>" : e.esp ? "<p>No aparece salvaje.</p>" : "<p>No aparece salvaje por su cuenta" + (S.length || A.length ? " (mira abajo)." : e.pr.length ? ": se consigue evolucionando." : ".") + "</p>")
       + bloque("Con Poké Snack", S) + bloque("Alfa, los grandes y fuertes", A)
       + "<h3>Qué suelta al derrotarlo</h3>" + (e.dr.length ? drops(e.dr) + '<p class="suave">Probabilidad de que caiga al menos uno en cada combate ganado.</p>' : "<p>No suelta nada.</p>")
       + (e.pr.length || e.ev.length ? "<h3>Evolución</h3>" + e.pr.map(i => enlace(F[i], "Evoluciona a " + esc(e.m) + ": " + F[i].ev.filter(v => v[0] === e.id).slice(0, 2).map(v => evoTxt(v[1], v[2])).join(" · o "))).join("")

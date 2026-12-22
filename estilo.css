@@ -137,3 +137,4 @@ dialog { background: var(--panel); color: var(--texto); border: 3px solid var(--
 @media (max-width: 940px) { .tcuerpo { grid-template-columns: minmax(0, 1fr); } .tder { order: -1; position: static; width: 100%; } }
 .mapa:not(.cerca) .sitio.gim, .mapa:not(.cerca) .sitio.pc { width: 14px; height: 14px; font-size: 0; }
 @media (max-width: 940px) { .local { width: 10px; height: 10px; border-width: 1px; } .local.on { width: 18px; height: 18px; border-width: 2px; box-shadow: 0 0 0 2px #1a1238; } .mapa:not(.cerca) .sitio { width: 9px !important; height: 9px !important; border-width: 1px; } }
+.pk.esp { border-color: #c79bff; background: #2a1f78; } .pk.esp .ex { color: #dcc2ff; } .pk.esp.si { border-color: var(--oro); background: #14568f; } .leyenda i.esp { border-color: #c79bff; background: #2a1f78; }
