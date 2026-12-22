@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14123a">
+<title>Tiendas · Cobblemon Abramon</title>
+<meta name="description" content="Qué vende cada tienda de Ciudad Aurora, a cuánto y dónde está, sobre un mapa de la ciudad visto desde arriba.">
+<meta property="og:title" content="Tiendas · Cobblemon Abramon">
+<meta property="og:description" content="Qué vende cada tienda de Ciudad Aurora, a cuánto y dónde está, sobre un mapa de la ciudad visto desde arriba.">
+<meta property="og:image" content="https://adriabc06.github.io/abramon/img/compartir.jpg">
+<link rel="icon" href="img/abra.png">
+<link rel="stylesheet" href="estilo.css?v=64d68374">
+</head>
+<body class="p-tiendas">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cab">
+  <a class="marca" href="index.html"><img src="img/abra.png" alt="" width="38" height="38"><span>Cobblemon <b>Abramon</b></span></a>
+  <nav aria-label="Secciones">
+    <a href="index.html">Inicio</a>
+    <a href="pokedex.html">Pokédex</a>
+    <a href="tiendas.html" aria-current="page">Tiendas</a>
+    <a href="guias.html">Guías</a>
+    <a href="wiki.html">Wiki</a>
+    <a href="preguntas.html">Preguntas</a>
+  </nav>
+</header>
+<main id="contenido">
+<h1>Tiendas de Ciudad Aurora</h1>
+<p class="entrada">Elige una tienda para ver qué vende y dónde están todos sus locales. O busca un objeto: te decimos en qué tienda está y a cuánto.</p>
+<div class="tcuerpo">
+  <div class="tizq">
+    <input id="q" class="campo claro" type="search" placeholder="Busca una tienda o un objeto" aria-label="Buscar tienda u objeto" autocomplete="off">
+    <div id="tl" class="tlista"><p>Cargando las tiendas…</p></div>
+    <section id="tf" class="tficha" hidden aria-live="polite"></section>
+  </div>
+  <div class="tder">
+    <div class="mapa" id="mapa"><div class="mundo" id="mundo"><img src="img/mapa.webp" alt="Ciudad Aurora vista desde arriba" width="1872" height="1872" draggable="false"></div>
+      <span class="norte" aria-hidden="true">Norte</span>
+      <div class="zoom"><button type="button" data-z="1" aria-label="Acercar">+</button><button type="button" data-z="-1" aria-label="Alejar">−</button></div></div>
+    <p id="mt" class="mtexto" aria-live="polite">Cada punto es un local. Púlsalo para ver qué vende.</p>
+    <label class="casilla"><input type="checkbox" id="sitios" checked> Gimnasios, Pokémon Center y otros sitios</label>
+  </div>
+</div>
+<noscript><p class="aviso">Esta página necesita JavaScript.</p></noscript>
+
+</main>
+<footer>
+  <p><b>Cobblemon Abramon</b> · el servidor de la comunidad de AbrahamDGamer</p>
+  <p>Servidor de fans sin ánimo de lucro, no afiliado a Nintendo, The Pokémon Company ni Mojang. Sprites de Pokémon: PokéAPI. Datos sacados del propio servidor el 22-12-2026.</p>
+</footer>
+<script src="js/tiendas.js?v=64d68374" defer></script>
+</body>
+</html>
