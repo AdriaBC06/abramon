@@ -5,48 +5,54 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14123a">
 <title>Inicio · Cobblemon Abramon</title>
-<meta name="description" content="Web del servidor Cobblemon Abramon: guías, wiki y preguntas frecuentes.">
-<link rel="stylesheet" href="estilo.css">
+<meta name="description" content="Cobblemon Abramon, el servidor de Cobblemon de la comunidad de AbrahamDGamer: Pokédex, guías, tiendas y wiki.">
+<meta property="og:title" content="Inicio · Cobblemon Abramon">
+<meta property="og:description" content="Cobblemon Abramon, el servidor de Cobblemon de la comunidad de AbrahamDGamer: Pokédex, guías, tiendas y wiki.">
+<meta property="og:image" content="https://adriabc06.github.io/abramon/img/compartir.jpg">
+<link rel="icon" href="img/abra.png">
+<link rel="stylesheet" href="estilo.css?v=42d6070b">
 </head>
-<body>
+<body class="p-inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cab">
-  <a class="marca" href="index.html" aria-current="page">Cobblemon Abramon</a>
-  <nav>
+  <a class="marca" href="index.html"><img src="img/abra.png" alt="" width="38" height="38"><span>Cobblemon <b>Abramon</b></span></a>
+  <nav aria-label="Secciones">
     <a href="index.html" aria-current="page">Inicio</a>
+    <a href="pokedex.html">Pokédex</a>
     <a href="guias.html">Guías</a>
     <a href="wiki.html">Wiki</a>
     <a href="preguntas.html">Preguntas</a>
   </nav>
 </header>
-<main>
+<main id="contenido">
 <section class="portada">
   <h1>Cobblemon Abramon</h1>
-  <p>El servidor de Cobblemon de la comunidad de AbrahamDGamer: captura, combate, gimnasios, historia propia y una ciudad entera por descubrir.</p>
+  <div><a class="boton oro" href="pokedex.html">Abrir la Pokédex</a><a class="boton" href="guias.html">Cómo empezar</a></div>
 </section>
-<section>
-  <h2>Bienvenido</h2>
-  <p>Esta es la web del servidor. Aquí irán las guías, la wiki y las respuestas a las preguntas más habituales, para que no tengas que preguntarlo todo en el chat.</p>
-  <p>Desde el juego la abres con <code>/web</code>, <code>/wiki</code> o <code>/guia</code>, con la tecla <code>F9</code> o hablando con Alma, junto a la Torre Aurora.</p>
-</section>
-<section>
-  <h2>Secciones</h2>
-  <div class="rejilla">
-    <a class="tarjeta" href="guias.html"><h3>Guías</h3><p>Cómo empezar, la economía, las tiendas, la crianza, la Arena de Combate...</p><span class="pronto">Próximamente</span></a>
-    <a class="tarjeta" href="wiki.html"><h3>Wiki</h3><p>Gimnasios, Liga, Pokémon, objetos y lugares de Ciudad Aurora.</p><span class="pronto">Próximamente</span></a>
-    <a class="tarjeta" href="preguntas.html"><h3>Preguntas frecuentes</h3><p>Las dudas de siempre, resueltas en un sitio.</p><span class="pronto">Próximamente</span></a>
+<section class="banda">
+  <h2>El servidor de la comunidad de AbrahamDGamer</h2>
+  <p class="entrada">Captura, combate, consigue las 18 medallas y vive la historia de Ciudad Aurora. Aquí tienes todo lo que hay que saber, sacado del propio servidor.</p>
+  <div class="puertas">
+    <a class="puerta dex" href="pokedex.html"><h3>Pokédex</h3><p>Los 1025 Pokémon: en qué biomas aparecen, qué sueltan y con qué probabilidad. Con tu lista de capturados por regiones.</p><span class="fila"><span class="sp s1"></span><span class="sp s2"></span><span class="sp s3"></span></span></a>
+    <a class="puerta" href="wiki.html"><h3>Wiki</h3><p>Las tiendas de Ciudad Aurora, los gimnasios y la Liga.</p></a>
+    <a class="puerta" href="guias.html"><h3>Guías</h3><p>Primeros pasos, crianza y Arena de Combate.</p></a>
+    <a class="puerta" href="preguntas.html"><h3>Preguntas frecuentes</h3><p>Las dudas de siempre, resueltas en un sitio.</p></a>
   </div>
-</section>
-<section>
   <h2>Normas básicas</h2>
-  <ul>
+  <ul class="texto">
     <li>Respeta a todo el mundo, en el chat y en el juego.</li>
     <li>Nada de trampas ni de aprovechar fallos: si encuentras uno, avisa.</li>
-    <li>Las sugerencias, por el buzón junto a la Torre Aurora o con <code>/sugerencias</code>.</li>
   </ul>
+  <p class="suave">Desde el juego abres esta web con <code>/web</code>, <code>/wiki</code> o <code>/guia</code>, con la tecla <code>F9</code> o hablando con Alma, junto a la Torre Aurora.</p>
 </section>
 
 </main>
-<footer>Web provisional · Cobblemon Abramon es un servidor de fans sin ánimo de lucro, no afiliado a Nintendo, The Pokémon Company ni Mojang.</footer>
+<footer>
+  <p><b>Cobblemon Abramon</b> · el servidor de la comunidad de AbrahamDGamer</p>
+  <p>Servidor de fans sin ánimo de lucro, no afiliado a Nintendo, The Pokémon Company ni Mojang. Sprites de Pokémon: PokéAPI. Datos sacados del propio servidor el 22-12-2026.</p>
+</footer>
+
 </body>
 </html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14123a">
+<title>Pokédex · Cobblemon Abramon</title>
+<meta name="description" content="Dónde aparece cada Pokémon en Cobblemon Abramon, qué suelta y con qué probabilidad, y tu lista de capturados por regiones.">
+<meta property="og:title" content="Pokédex · Cobblemon Abramon">
+<meta property="og:description" content="Dónde aparece cada Pokémon en Cobblemon Abramon, qué suelta y con qué probabilidad, y tu lista de capturados por regiones.">
+<meta property="og:image" content="https://adriabc06.github.io/abramon/img/compartir.jpg">
+<link rel="icon" href="img/abra.png">
+<link rel="stylesheet" href="estilo.css?v=42d6070b">
+</head>
+<body class="p-pokedex">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cab">
+  <a class="marca" href="index.html"><img src="img/abra.png" alt="" width="38" height="38"><span>Cobblemon <b>Abramon</b></span></a>
+  <nav aria-label="Secciones">
+    <a href="index.html">Inicio</a>
+    <a href="pokedex.html" aria-current="page">Pokédex</a>
+    <a href="guias.html">Guías</a>
+    <a href="wiki.html">Wiki</a>
+    <a href="preguntas.html">Preguntas</a>
+  </nav>
+</header>
+<main id="contenido">
+<div class="dexm">
+  <div class="dexcab">
+    <div>
+      <h1>Pokédex</h1>
+      <p>Dónde aparece cada Pokémon, qué suelta y cómo se consigue en el servidor. Pulsa la Poké Ball de los que ya tienes: tu lista se guarda en este navegador.</p>
+    </div>
+    <div class="prog" id="prog" aria-live="polite">
+      <div class="l"><b id="p-n">0</b><span id="p-t">Cargando…</span></div>
+      <div class="barra" id="p-b"><i></i></div>
+      <p id="p-s"></p>
+    </div>
+  </div>
+  <div class="regs" id="regs" role="tablist" aria-label="Región"></div>
+  <div class="filtros">
+    <input id="f-q" type="search" placeholder="Nombre o número" aria-label="Buscar por nombre o número" autocomplete="off">
+    <select id="f-t" aria-label="Tipo"><option value="">Cualquier tipo</option></select>
+    <select id="f-b" aria-label="Bioma"><option value="">Cualquier bioma</option></select>
+    <select id="f-o" aria-label="Objeto que suelta"><option value="">Suelta cualquier objeto</option></select>
+    <div class="seg" id="f-e" role="group" aria-label="Capturados"><button type="button" data-e="" aria-pressed="true">Todos</button><button type="button" data-e="no" aria-pressed="false">Me faltan</button><button type="button" data-e="si" aria-pressed="false">Los tengo</button></div>
+  </div>
+  <div class="leyenda"><span><i class="ok"></i>Lo tienes</span><span><i></i>Cuenta para el logro</span><span><i class="no"></i>★ No cuenta para el logro de esta región</span><span><i class="blk"></i>Todavía no se puede conseguir</span><button type="button" id="copia">Guardar o pasar mi lista</button></div>
+  <p class="nota" id="nota" hidden></p>
+  <div class="dexcuerpo">
+    <div class="lista" id="lista"><div class="vacio">Cargando la Pokédex…</div></div>
+    <article class="ficha" id="ficha" aria-label="Ficha del Pokémon"></article>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" hidden><span></span><button type="button">Deshacer</button></div>
+<dialog id="dlg">
+  <h2>Tu lista de capturados</h2>
+  <p>Se guarda solo en este navegador. Copia este texto para guardarla o pasarla a otro dispositivo; para recuperarla, pégalo aquí y pulsa «Cargar».</p>
+  <textarea id="dlg-t" aria-label="Lista de capturados" spellcheck="false"></textarea>
+  <p id="dlg-m" class="suave"></p>
+  <div class="fila2"><button type="button" class="boton oro" id="dlg-c">Copiar</button><button type="button" class="boton" id="dlg-i">Cargar</button><button type="button" class="boton" id="dlg-x">Cerrar</button></div>
+</dialog>
+<noscript><p class="nota">La Pokédex necesita JavaScript.</p></noscript>
+
+</main>
+<footer>
+  <p><b>Cobblemon Abramon</b> · el servidor de la comunidad de AbrahamDGamer</p>
+  <p>Servidor de fans sin ánimo de lucro, no afiliado a Nintendo, The Pokémon Company ni Mojang. Sprites de Pokémon: PokéAPI. Datos sacados del propio servidor el 22-12-2026.</p>
+</footer>
+<script src="js/pokedex.js?v=42d6070b" defer></script>
+</body>
+</html>
