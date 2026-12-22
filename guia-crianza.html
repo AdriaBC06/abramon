@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14123a">
+<title>Crianza y variocolor · Cobblemon Abramon</title>
+<meta name="description" content="Cómo criar Pokémon en Cobblemon Abramon, qué se hereda y cómo mejorar la probabilidad de variocolor, con calculadora.">
+<meta property="og:title" content="Crianza y variocolor · Cobblemon Abramon">
+<meta property="og:description" content="Cómo criar Pokémon en Cobblemon Abramon, qué se hereda y cómo mejorar la probabilidad de variocolor, con calculadora.">
+<meta property="og:image" content="https://adriabc06.github.io/abramon/img/compartir.jpg">
+<link rel="icon" href="img/abra.png">
+<link rel="stylesheet" href="estilo.css?v=5f406b17">
+</head>
+<body class="">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cab">
+  <a class="marca" href="index.html"><img src="img/abra.png" alt="" width="38" height="38"><span>Cobblemon <b>Abramon</b></span></a>
+  <nav aria-label="Secciones">
+    <a href="index.html">Inicio</a>
+    <a href="pokedex.html">Pokédex</a>
+    <a href="tiendas.html">Tiendas</a>
+    <a href="guias.html" aria-current="page">Guías</a>
+    <a href="wiki.html">Wiki</a>
+    <a href="preguntas.html">Preguntas</a>
+  </nav>
+</header>
+<main id="contenido">
+<p class="migas"><a href="guias.html">Guías</a> / Crianza</p>
+<h1>Crianza y variocolor</h1>
+<p class="entrada">Cómo conseguir huevos, qué hereda la cría y cómo multiplicar la probabilidad de que salga variocolor.</p>
+<div class="conindice">
+<nav class="indice" aria-label="En esta página"><a href="#criar">Cómo se cría</a><a href="#hereda">Qué se hereda</a><a href="#brillo">Probabilidad de variocolor</a><a href="#calcular">Calculadora</a><a href="#incienso">Incienso Brillante</a><a href="#gafas">Gafas de criador</a><a href="#iris">Fragmentos iris</a></nav>
+<div class="texto">
+<h2 id="criar">Cómo se cría</h2>
+<ol>
+<li>Fabrica un <b>Bloque redil</b> con 5 tablones, un PC, 2 de trigo y una tolva:
+<div class="receta" role="img" aria-label="Receta: fila de arriba, tres tablones; fila del medio, tablón, PC y tablón; fila de abajo, trigo, tolva y trigo"><i>Tablón</i><i>Tablón</i><i>Tablón</i><i>Tablón</i><i>PC</i><i>Tablón</i><i>Trigo</i><i>Tolva</i><i>Trigo</i></div></li>
+<li>Deja en él a los dos padres: un macho y una hembra que compartan <b>grupo huevo</b>, o cualquiera de ellos con un <b>Ditto</b>. El grupo huevo de cada Pokémon está en su ficha de la <a href="pokedex.html">Pokédex</a>. Dos Ditto juntos no dan nada.</li>
+<li>Activa la crianza con el botón de la pantalla del redil.</li>
+<li>Pondrán un huevo cada <b>7 a 12 minutos</b>, más o menos. En el redil caben 5: si se llena, dejan de poner.</li>
+<li>Lleva el huevo en el inventario hasta que eclosione. La mayoría tarda unos 10 minutos y las especies más raras, más. Con un Pokémon con <b>Cuerpo Llama</b>, <b>Escudo Magma</b> o <b>Combustible</b> en el equipo va más rápido.</li>
+</ol>
+<div class="aviso"><p><b>Ojo:</b> un Pokémon que ha pasado por el Centro de Entrenamiento para cambiar sus IV ya no puede criar. Cría primero y entrena después.</p></div>
+<h2 id="hereda">Qué se hereda</h2>
+<div class="tabla"><table>
+<tr><th>Qué</th><th>Cómo funciona</th></tr>
+<tr><td>IV</td><td>3 de los 6 vienen de los padres y el resto salen al azar. Si uno lleva <b>Lazo destino</b>, se heredan <b>5</b></td></tr>
+<tr><td>Naturaleza</td><td>Al azar. Si un padre lleva <b>Piedra eterna</b>, la cría sale siempre con la suya</td></tr>
+<tr><td>Habilidad</td><td>Lo normal es que tenga la de la madre (o la del otro padre, si crías con Ditto). La habilidad oculta también se puede heredar</td></tr>
+<tr><td>Movimientos huevo</td><td>Los que conozca cualquiera de los dos padres</td></tr>
+<tr><td>Poké Ball</td><td>La de la madre. Si los padres son de la misma especie, la de uno de los dos. Con Ditto, la del otro</td></tr>
+</table></div>
+<p>El Lazo destino cuesta 30.000 ₽ en la <a href="tiendas.html#tienda_combate">Tienda de Combate</a> (uno al día) y la Piedra eterna, 1.500 ₽ en la <a href="tiendas.html#joyeria">Joyería de Piedras</a>.</p>
+<h2 id="brillo">Probabilidad de variocolor</h2>
+<p>Un huevo decide si es variocolor <b>en el momento en que lo ponen</b>, no al eclosionar. Se parte de 1 entre 8.192 y todo lo que tengas se multiplica:</p>
+<div class="tabla"><table>
+<tr><th>Qué</th><th class="n">Multiplica</th></tr>
+<tr><td>Método Masuda: los padres son de entrenadores originales distintos</td><td class="n">×4</td></tr>
+<tr><td>Cada padre variocolor</td><td class="n">×2</td></tr>
+<tr><td>Incienso Brillante</td><td class="n">×4</td></tr>
+<tr><td>Hora del brillo</td><td class="n">×2</td></tr>
+<tr><td>Fragmentos iris</td><td class="n">×1,1 a ×2</td></tr>
+</table></div>
+<p>En los Pokémon salvajes solo cuentan la hora del brillo y los fragmentos iris: como mucho, 1 entre 2.048.</p>
+<h2 id="calcular">Calculadora</h2>
+<form class="calc" id="calc">
+<label class="casilla"><input type="checkbox" name="masuda"> Padres de distinto entrenador</label>
+<label class="casilla"><input type="checkbox" name="incienso"> Incienso Brillante</label>
+<label class="casilla"><input type="checkbox" name="brillo"> Hora del brillo</label>
+<label>Padres variocolor <select name="padres" class="campo claro"><option value="0">Ninguno</option><option value="1">Uno</option><option value="2">Los dos</option></select></label>
+<label>Fragmentos iris <select name="iris" class="campo claro"><option value="0">0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></label>
+<output id="res" aria-live="polite"><b>1 entre 8.192</b><span></span></output>
+</form>
+<h2 id="incienso">Incienso Brillante</h2>
+<p>Se compra en la <a href="tiendas.html#crianza">Tienda de Crianza</a> por 20.000 ₽, <b>uno al día</b>. Equípaselo a uno de los padres: basta con uno. Dura <b>25 huevos</b> y luego desaparece. Como ocupa el hueco del objeto, ese padre no puede llevar a la vez el Lazo destino o la Piedra eterna: pónselos al otro.</p>
+<h2 id="gafas">Gafas de criador</h2>
+<p>Cuestan 1.000 ₽ en la misma tienda. Póntelas en la ranura de la cara y verás brillar en tu inventario los huevos que vayan a ser variocolor, sin esperar a que eclosionen.</p>
+<h2 id="iris">Fragmentos iris</h2>
+<p>Ganas uno por cada Pokédex regional que completes al 100 % y reclames en el libro de misiones. Con uno la probabilidad se multiplica por 1,1; con dos, por 1,2; así hasta 1,8 con ocho. Con los nueve, <b>por 2</b>. Sirven para huevos y para salvajes. Consulta los tuyos con <code>/iris</code> y lo que te falta en la <a href="pokedex.html">Pokédex</a>.</p>
+<p>La <b>hora del brillo</b> llega por sorpresa entre una y tres veces al día. Con <code>/eventos</code> ves si está activa.</p>
+</div></div>
+
+</main>
+<footer>
+  <p><b>Cobblemon Abramon</b> · el servidor de la comunidad de AbrahamDGamer</p>
+  <p>Servidor de fans sin ánimo de lucro, no afiliado a Nintendo, The Pokémon Company ni Mojang. Sprites de Pokémon: PokéAPI. Datos sacados del propio servidor el 22-12-2026.</p>
+</footer>
+<script src="js/crianza.js?v=5f406b17" defer></script>
+</body>
+</html>
