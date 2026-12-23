@@ -6,7 +6,7 @@
   const num = n => n.toLocaleString("es-ES", { useGrouping: "always" });
   const plural = (n, a, b) => `${n} ${n === 1 ? a : b}`;
   let D;
-  try { const r = await fetch("datos/tiendas.json?v=5f406b17"); if (!r.ok) throw 0; D = await r.json(); }
+  try { const r = await fetch("datos/tiendas.json?v=65a8cadc"); if (!r.ok) throw 0; D = await r.json(); }
   catch { $("#tl").innerHTML = "<p>No se han podido cargar las tiendas. Recarga la página.</p>"; return; }
   const T = D.tiendas, porId = Object.fromEntries(T.map(t => [t.id, t]));
   T.forEach(t => { t.b = llano(t.m); t.a.forEach((a, i) => { a.i = i; a.b = llano(a.m); }); });
@@ -61,7 +61,7 @@
     zona.querySelectorAll("[data-t]").forEach(e => { const i = +e.dataset.i, c = D.columnas; e.style.backgroundImage = `url(img/tiendas/${e.dataset.t}.webp)`; e.style.backgroundSize = c * 36 + "px auto"; e.style.backgroundPosition = `${-(i % c) * 36}px ${-Math.floor(i / c) * 36}px`; });
   }
   const limite = (t, a) => a.u ? "uno por jugador, para siempre" : a.l ? `${t.v ? "hasta" : "máx."} ${a.l} al día` : "";
-  const art = (t, a, con) => `<li>${icono(t, a.i)}<span class="an"><b>${esc(a.m)}</b>${con ? `<a href="#${t.id}">${esc(t.m)}</a>` : ""}${limite(t, a) ? `<small>${limite(t, a)}</small>` : ""}${a.d ? `<details><summary>Descripción</summary>${esc(a.d)}</details>` : ""}</span><span class="pr">${num(a.p)} ₽</span></li>`;
+  const art = (t, a, con) => `<li>${icono(t, a.i)}<span class="an"><b>${esc(a.m)}</b>${con ? `<a href="#${t.id}">${esc(t.m)}</a>` : ""}${limite(t, a) ? `<small>${limite(t, a)}</small>` : ""}${a.d ? `<details><summary>Descripción</summary>${esc(a.d)}</details>` : ""}${t.id === "robots" && !con ? `<button type="button" class="ver3d" data-r="${esc(a.m)}">Ver en 3D</button>` : ""}</span><span class="pr">${num(a.p)} ₽</span></li>`;
   function lista() {
     const q = llano($("#q").value.trim());
     if (q.length >= 2) {
@@ -93,9 +93,18 @@
       + (t.j ? `<p><a class="boton" href="#${t.j}">${t.v ? "Ver lo que vende" : "Ver lo que te compra"}</a></p>` : "")
       + (rot.length ? `<details><summary>Las ${D.mt.length} MT que pueden salir</summary><div class="tabla"><table><tr><th>MT</th><th>Tipo</th><th class="n">Precio</th></tr>${D.mt.map(m => `<tr><td>${esc(m[0])}</td><td>${m[1]}</td><td class="n">${num(m[2])} ₽</td></tr>`).join("")}</table></div></details><h3>Siempre a la venta</h3>` : "")
       + (fijos.length > 40 ? '<input class="campo claro" id="qa" type="search" placeholder="Buscar en esta tienda" aria-label="Buscar en esta tienda" autocomplete="off">' : "")
+      + (t.id === "robots" ? '<div id="visor" class="visor"><p>Cargando los modelos 3D…</p></div>' : "")
       + `<ul class="arts">${fijos.map(a => art(t, a)).join("")}</ul>`;
     pintar(f);
+    if (t.id === "robots") robots(f);
     const qa = $("#qa"); if (qa) qa.oninput = () => { const v = llano(qa.value.trim()); f.querySelectorAll(".arts li").forEach((li, i) => { li.hidden = !fijos[i].b.includes(v); }); };
+  }
+  async function robots(f) {
+    const caja = f.querySelector("#visor"), bs = [...f.querySelectorAll(".ver3d")];
+    const v = await visorRobots(caja, m => bs.forEach(b => b.setAttribute("aria-pressed", b.dataset.r === m)));
+    if (!v) { bs.forEach(b => b.remove()); return; }
+    bs.forEach(b => { if (!v.nombres.includes(b.dataset.r)) b.remove(); b.onclick = () => { v.elegir(b.dataset.r); caja.scrollIntoView({ block: "nearest" }); }; });
+    v.elegir(v.nombres[0]);
   }
   function ruta(ini) {
     actual = porId[location.hash.slice(1)] || null;

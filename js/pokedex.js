@@ -13,7 +13,7 @@
 
   let D;
   try {
-    const r = await fetch("datos/pokedex.json?v=5f406b17");
+    const r = await fetch("datos/pokedex.json?v=65a8cadc");
     if (!r.ok) throw 0;
     D = await r.json();
   } catch {
