@@ -1,0 +1,18 @@
+{
+"iris.keybind.wireframe": "Malla de alambre (solo un jugador)",
+"iris.keybinds": "Iris",
+"iris.load.failure.generic": "Iris ha tenido un problema al cargar el shader; informa a los desarrolladores de Iris. ",
+"iris.load.failure.shader": "¡No se ha podido cargar el paquete de shaders! Informa del error a su autor. ",
+"iris.nec.failure.description": "No es recomendable usar Not Enough Crashes porque puede romper el juego severamente al manejar los errores y no brindar resultados precisos.\nBuenas alternativas son MixinTrace y Crafty Crashes, que pueden identificar la causa de un error de manera más confiable y no dejan al juego en un estado inválido.",
+"iris.nec.failure.title": "¡[%s] Not Enough Crashes detectado!",
+"iris.shaders.debug.restartNoDebug": "Depuración de shaders activada; la depuración de OpenGL no es compatible con NeoForge.",
+"iris.shaders.ssbofailure": "El shader pide una función (SSBO) que tu gráfica no admite; puede que no se vea bien.",
+"iris.unsupported.iris": "Iris",
+"iris.unsupported.pack.macos": "\nmacOS da problemas con muchos paquetes de shaders.",
+"label.iris.true": "Activado",
+"options.iris.colorSpace": "Espacio de color",
+"options.iris.colorSpace.sodium_tooltip": "El espacio de color al que se convierte la pantalla. Funciona encima de los shaders. Si tienes dudas, usa SRGB.",
+"options.iris.shaderPackSelection": "Paquetes de shaders...",
+"options.iris.shaderPackSelection.title": "Paquetes de shaders",
+"options.iris.shadowDistance.sodium_tooltip": "La distancia de sombras decide hasta dónde se dibuja el terreno al calcular las sombras. Cuanto menor es, menos terreno se dibuja y mejores son los FPS. No se puede cambiar en los paquetes que fijan su propia distancia. La distancia real está limitada por la distancia de dibujado."
+}

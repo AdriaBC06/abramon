@@ -1,0 +1,4 @@
+type=item
+items=leather_helmet
+texture=gorra_pikachu
+components.~custom_data.servidor.cosmetico=gorra_pikachu

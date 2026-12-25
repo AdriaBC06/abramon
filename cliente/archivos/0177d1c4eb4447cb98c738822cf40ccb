@@ -1,0 +1,20 @@
+{
+"block.cobblemonminigames.diglett_pinball": "Diglett de pinball",
+"block.cobblemonminigames.gengar_pinball": "Gengar de pinball",
+"block.cobblemonminigames.meowth_pinball": "Meowth de pinball",
+"block.cobblemonminigames.seel_pinball": "Seel de pinball",
+"text.cobblemonminigames.blackjack.title": "Blackjack",
+"text.cobblemonminigames.coin_case.total": "Total",
+"text.cobblemonminigames.derby.title": "Derbi",
+"text.cobblemonminigames.flappybird.title": "Flappy Bird",
+"text.cobblemonminigames.home.title": "Recreativa",
+"text.cobblemonminigames.pinball.table.diglett": "Diglett de pinball",
+"text.cobblemonminigames.pinball.table.gengar": "Gengar de pinball",
+"text.cobblemonminigames.pinball.table.meowth": "Meowth de pinball",
+"text.cobblemonminigames.pinball.table.seel": "Seel de pinball",
+"text.cobblemonminigames.pinball.title": "Pinball",
+"text.cobblemonminigames.roulette.message.jackpot": "¡Premio gordo!",
+"text.cobblemonminigames.slot_machine.button.info": "Datos",
+"text.cobblemonminigames.snake.title": "Serpiente",
+"text.cobblemonminigames.voltorb_flip.title": "Giravoltorb"
+}

@@ -1,0 +1,10 @@
+{
+"spruceui.gui.unbind": "Desenlazar",
+"spruceui.narration.toggle_switch": "Interruptor: %s, en estado %s",
+"spruceui.narrator.separator": "%s separador",
+"spruceui.options.generic.fancy": "Detallados",
+"spruceui.options.generic.fast": "Rápidos",
+"spruceui.options.generic.fastest": "Más rápidas",
+"spruceui.options.generic.simple": "Simple",
+"spruceui.widget.separator": "Separador"
+}

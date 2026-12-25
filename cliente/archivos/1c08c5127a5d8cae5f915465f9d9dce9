@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/map"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 7600
+      },
+      "model": "servidor:carteles_info/viviendas_fondo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7601
+      },
+      "model": "servidor:carteles_info/viviendas_dibujo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7602
+      },
+      "model": "servidor:carteles_info/viviendas_comando"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+"canvas.generation.0": "Original",
+"item.xercapaint.item_canvas_glass": "Lienzo de cristal",
+"item.xercapaint.item_canvas_glass_large": "Lienzo de cristal grande",
+"item.xercapaint.item_canvas_glass_long": "Lienzo de cristal largo",
+"item.xercapaint.item_canvas_glass_tall": "Lienzo de cristal alto",
+"xercapaint.import.fail.material": "Para importar este cuadro en supervivencia, el lienzo debe ser del material correcto (%1$s)"
+}

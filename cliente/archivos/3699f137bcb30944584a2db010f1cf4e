@@ -1,0 +1,6 @@
+Créditos de las texturas del paquete de recursos (generado por scripts/generar_tiendas.py)
+
+- Uniforme de sirvienta: Vestido, falda y medias: «The maid's armor» (Modrinth, CC0). Cofia: propia.
+- Iconos de los cosméticos de Pikachu: dibujados por scripts/cosmeticos.py (propios).
+- Latas de Poké Energy (7): dibujadas por scripts/latas.py (propias).
+- Pantallas y carteles de anuncios: dibujados por scripts/anuncios.py (propios), con sprites de Pokémon de PokeAPI (github.com/PokeAPI/sprites), iconos de objetos de Cobblemon y la fuente de Minecraft.

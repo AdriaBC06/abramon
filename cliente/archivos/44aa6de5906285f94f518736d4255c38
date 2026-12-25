@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/potion_overlay",
+    "layer1": "minecraft:item/potion"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 7100
+      },
+      "model": "servidor:item/poke_energy/original"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7101
+      },
+      "model": "servidor:item/poke_energy/voltio"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7102
+      },
+      "model": "servidor:item/poke_energy/llamarada"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7103
+      },
+      "model": "servidor:item/poke_energy/marea"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7104
+      },
+      "model": "servidor:item/poke_energy/eclipse"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7105
+      },
+      "model": "servidor:item/poke_energy/cero"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7106
+      },
+      "model": "servidor:item/poke_energy/dorada"
+    }
+  ]
+}

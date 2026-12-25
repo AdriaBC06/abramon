@@ -1,0 +1,12 @@
+{
+"movingelevators.block.button_block": "Panel remoto de ascensor",
+"movingelevators.block.display_block": "Pantalla de ascensor",
+"movingelevators.block.elevator_block": "Controlador de ascensor",
+"movingelevators.elevator.arrive_sound": "El ascensor ha llegado",
+"movingelevators.elevator.empty": "No hay cabina en esta planta.",
+"movingelevators.elevator.invalid_block": "Bloque no válido «%s» en la cabina, en %s.",
+"movingelevators.elevator.no_cabins": "No hay cabinas disponibles.",
+"movingelevators.elevator.obstructed": "El hueco de la cabina está bloqueado por «%s» en %s.",
+"movingelevators.elevator_screen.current_speed": "%s bloques/tick",
+"movingelevators.item_group": "Moving Elevators"
+}

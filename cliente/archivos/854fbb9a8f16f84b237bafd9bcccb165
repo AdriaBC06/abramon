@@ -1,0 +1,14 @@
+{
+"block.computercraft.monitor_normal": "Monitor",
+"dataPack.turtle_storage.description": "Mejoras de almacenamiento de tortuga",
+"gui.computercraft.config.http.proxy": "Proxy",
+"gui.computercraft.config.term_sizes.monitor": "Monitor",
+"gui.computercraft.config.term_sizes.pocket_computer.height.tooltip": "Alto de la terminal del ordenador de bolsillo",
+"gui.computercraft.config.term_sizes.pocket_computer.width.tooltip": "Ancho de la terminal del ordenador de bolsillo",
+"itemGroup.computercraft": "ComputerCraft",
+"tag.item.computercraft.dyeable": "Objetos que se pueden teñir",
+"tag.item.computercraft.pocket_computers": "Ordenadores de bolsillo",
+"tag.item.computercraft.turtle_can_place": "Objetos que coloca la tortuga",
+"tracking_field.computercraft.max": "%s (máx.)",
+"upgrade.computercraft.storage.adjective": "Almacenamiento"
+}

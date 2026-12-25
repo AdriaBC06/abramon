@@ -1,0 +1,410 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/paper"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 7200
+      },
+      "model": "servidor:anuncios/info_spawn"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7201
+      },
+      "model": "servidor:anuncios/pokeballs"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7202
+      },
+      "model": "servidor:anuncios/info_arena"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7203
+      },
+      "model": "servidor:anuncios/pocion"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7204
+      },
+      "model": "servidor:anuncios/info_recados"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7205
+      },
+      "model": "servidor:anuncios/centro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7206
+      },
+      "model": "servidor:anuncios/info_tesoro"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7207
+      },
+      "model": "servidor:anuncios/liga"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7208
+      },
+      "model": "servidor:anuncios/info_gimmighoul"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7209
+      },
+      "model": "servidor:anuncios/energy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7210
+      },
+      "model": "servidor:anuncios/info_bodas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7211
+      },
+      "model": "servidor:anuncios/brillo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7212
+      },
+      "model": "servidor:anuncios/info_subastas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7213
+      },
+      "model": "servidor:anuncios/desfile"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7214
+      },
+      "model": "servidor:anuncios/info_incursiones"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7215
+      },
+      "model": "servidor:anuncios/casino"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7216
+      },
+      "model": "servidor:anuncios/info_comandos"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7217
+      },
+      "model": "servidor:anuncios/cafe"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7218
+      },
+      "model": "servidor:anuncios/info_poketoken_h"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7250
+      },
+      "model": "servidor:anuncios/info_casino"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7251
+      },
+      "model": "servidor:anuncios/energy_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7252
+      },
+      "model": "servidor:anuncios/info_entrenadora"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7253
+      },
+      "model": "servidor:anuncios/brillo_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7254
+      },
+      "model": "servidor:anuncios/info_entrenadores"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7255
+      },
+      "model": "servidor:anuncios/liga_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7256
+      },
+      "model": "servidor:anuncios/info_robots"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7257
+      },
+      "model": "servidor:anuncios/info_encargos"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7258
+      },
+      "model": "servidor:anuncios/centro_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7259
+      },
+      "model": "servidor:anuncios/info_titulos"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7260
+      },
+      "model": "servidor:anuncios/pokeballs_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7261
+      },
+      "model": "servidor:anuncios/info_billetes"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7262
+      },
+      "model": "servidor:anuncios/casino_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7263
+      },
+      "model": "servidor:anuncios/info_poketoken_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7280
+      },
+      "model": "servidor:anuncios/twitch"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7281
+      },
+      "model": "servidor:anuncios/twitch_envivo"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7282
+      },
+      "model": "servidor:anuncios/twitch_sigue"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7283
+      },
+      "model": "servidor:anuncios/twitch_shiny"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7284
+      },
+      "model": "servidor:anuncios/twitch_servidor"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7285
+      },
+      "model": "servidor:anuncios/twitch_chat"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7300
+      },
+      "model": "servidor:anuncios/cartel_super_ball"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7301
+      },
+      "model": "servidor:anuncios/cartel_revivir"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7302
+      },
+      "model": "servidor:anuncios/cartel_bayas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7303
+      },
+      "model": "servidor:anuncios/cartel_pelipper"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7304
+      },
+      "model": "servidor:anuncios/cartel_gimnasios"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7305
+      },
+      "model": "servidor:anuncios/cartel_almacenes"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7306
+      },
+      "model": "servidor:anuncios/cartel_bicis"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7307
+      },
+      "model": "servidor:anuncios/cartel_pastel"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7308
+      },
+      "model": "servidor:anuncios/cartel_pokedex"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7309
+      },
+      "model": "servidor:anuncios/cartel_torre"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7310
+      },
+      "model": "servidor:anuncios/cartel_mochilas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7311
+      },
+      "model": "servidor:anuncios/cartel_liga_v"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7312
+      },
+      "model": "servidor:anuncios/cartel_heladeria"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7313
+      },
+      "model": "servidor:anuncios/cartel_boutique"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7314
+      },
+      "model": "servidor:anuncios/cartel_cafeteria"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7315
+      },
+      "model": "servidor:anuncios/cartel_caramelos"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7316
+      },
+      "model": "servidor:anuncios/cartel_pokeparadas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7317
+      },
+      "model": "servidor:anuncios/cartel_fichas"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7318
+      },
+      "model": "servidor:anuncios/cartel_pociones"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7319
+      },
+      "model": "servidor:anuncios/cartel_energy_c"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7320
+      },
+      "model": "servidor:anuncios/cartel_dulces"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7321
+      },
+      "model": "servidor:anuncios/cartel_jugueteria"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7322
+      },
+      "model": "servidor:anuncios/cartel_panaderia"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7323
+      },
+      "model": "servidor:anuncios/cartel_floristeria"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7324
+      },
+      "model": "servidor:anuncios/cartel_discos"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7325
+      },
+      "model": "servidor:anuncios/cartel_libreria"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7326
+      },
+      "model": "servidor:anuncios/cartel_centro_c"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7327
+      },
+      "model": "servidor:anuncios/cartel_brillo_c"
+    }
+  ]
+}

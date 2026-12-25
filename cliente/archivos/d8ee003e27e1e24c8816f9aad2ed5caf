@@ -1,0 +1,20 @@
+{
+"config.jamlib.edit_manually": "Editar a mano",
+"config.jamlib.matches_regex_tooltip": "El valor debe cumplir esta expresión regular: %s",
+"config.jamlib.open": "Abrir",
+"config.jamlib.requires_restart_tooltip": "Hay que reiniciar para aplicar este cambio",
+"config.jamlib.reset": "Restablecer",
+"config.jamlib.reset_tooltip": "Restablecer el valor predeterminado",
+"config.jamlib.selection_screen_title": "Elegir configuración de %s",
+"config.jamlib.within_range_tooltip": "El valor debe estar entre %d y %d",
+"text.jamlib.renamed_1": "Se ha cambiado el nombre de estos archivos de mods; suele ser señal de un mod %s.",
+"text.jamlib.renamed_1.1": "redistribuido sin permiso",
+"text.jamlib.renamed_2": "Sitios como %s %s y se pueden usar para %s. Los mods oficiales están en %s y %s.",
+"text.jamlib.renamed_2.1": "9minecraft",
+"text.jamlib.renamed_2.2": "perjudican a quienes hacen mods",
+"text.jamlib.renamed_2.3": "distribuir malware",
+"text.jamlib.renamed_2.4": "CurseForge",
+"text.jamlib.renamed_2.5": "Modrinth",
+"text.jamlib.renamed_3": "Este mensaje solo aparecerá una vez. %s.",
+"text.jamlib.renamed_3.1": "Si crees que es un falso positivo, contacta con el autor del mod"
+}

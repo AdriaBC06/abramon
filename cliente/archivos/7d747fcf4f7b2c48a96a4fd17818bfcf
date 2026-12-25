@@ -1,0 +1,6 @@
+{
+"config.citresewn-defaults.title": "CIT Resewn: Defaults",
+"config.citresewn-defaults.tooltip": "Ir a la configuración de los valores predeterminados",
+"config.citresewn-defaults.type_enchantment_scroll_multiplier.title": "Tipo encantamiento: multiplicador de movimiento",
+"config.citresewn-defaults.type_enchantment_scroll_multiplier.tooltip": "Multiplicador general de la velocidad del brillo de los encantamientos CIT"
+}

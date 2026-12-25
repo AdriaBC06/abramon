@@ -1,0 +1,4 @@
+type=item
+items=cookie
+texture=medalla_chocolate
+components.~custom_data.servidor_historia=medalla_chocolate

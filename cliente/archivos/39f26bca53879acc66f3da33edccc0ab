@@ -1,0 +1,4 @@
+type=item
+items=chainmail_helmet
+texture=icono_helmet
+components.~custom_data.servidor.traje=sirvienta

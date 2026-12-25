@@ -1,0 +1,7 @@
+{
+"category.emotecraft.keybinding": "Emotecraft",
+"emotecraft.menu": "Configuración de emotes",
+"emotecraft.otherconfig.checkPose": "Comprobar postura",
+"emotecraft.otherconfig.checkPose.tooltip": "Emotecraft para el emote si cambias a una postura que no toca (si lo desactivas, quizá no se pare al agacharte)",
+"emotecraft.otherconfig.debug": "Depurar"
+}

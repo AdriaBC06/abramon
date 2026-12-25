@@ -1,0 +1,14 @@
+{
+ "parent": "item/generated",
+ "textures": {
+  "layer0": "cobbreeding:item/manaphy_egg"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 7300
+   },
+   "model": "servidor:item/huevo_variocolor"
+  }
+ ]
+}

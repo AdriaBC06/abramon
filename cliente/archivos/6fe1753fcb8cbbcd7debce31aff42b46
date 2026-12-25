@@ -1,0 +1,4 @@
+type=item
+items=chainmail_boots
+texture=icono_boots
+components.~custom_data.servidor.traje=sirvienta

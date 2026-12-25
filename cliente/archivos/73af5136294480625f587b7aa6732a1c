@@ -1,0 +1,12 @@
+{
+"accessories.slot.pocket": "Pocket",
+"text.config.accessories_compat.option.addPocketSlot": "Añadir hueco de bolsillo",
+"text.config.accessories_compat.option.addPocketSlot.tooltip": "Añade un hueco de bolsillo que imita el de Curios",
+"text.config.accessories_compat.option.dumpDataWhenNullEntries": "Volcar datos con entradas nulas",
+"text.config.accessories_compat.option.dumpDataWhenNullEntries.tooltip": "Útil cuando un valor nulo provoca un error en los trinkets y cierra el juego",
+"text.config.accessories_compat.option.showPocketSlotInTooltip": "Mostrar el hueco de bolsillo en la descripción",
+"text.config.accessories_compat.option.showPocketSlotInTooltip.tooltip": "Muestra el hueco de bolsillo en la descripción si no es válido de por sí",
+"text.config.accessories_compat.option.slotIdRedirects": "Redirección de ID de huecos",
+"text.config.accessories_compat.option.slotIdRedirects.tooltip": "Útil para redirigir un hueco de trinket a un tipo de hueco normal de Accessories",
+"text.config.accessories_compat.title": "Configuración de Accessories Compat"
+}

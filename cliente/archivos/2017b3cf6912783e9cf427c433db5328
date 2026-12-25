@@ -1,0 +1,23 @@
+{
+"ftbteams.config.server.limited_lives": "Vidas de equipo limitadas",
+"ftbteams.config.server.limited_lives.tooltip": "Si es >0, las vidas del grupo son limitadas:\n• Cuando muere un miembro, se pierde una vida del grupo\n• Si muere un miembro y no quedan vidas, se le expulsa del grupo\n• Si muere el dueño, pasa a serlo un miembro al azar (los oficiales tienen prioridad)\n• Los grupos sin vidas no pueden invitar a nadie.",
+"ftbteams.config.server.max_party_size": "Tamaño máximo del grupo",
+"ftbteams.config.server.max_party_size.tooltip": "Si es >0, los grupos no pueden tener más jugadores que este número.\nSi es 0, no hay límite.\nNota: si lo cambias y ya hay grupos más grandes, seguirán con su tamaño actual, pero no podrán invitar a nadie más.",
+"ftbteams.disbanded_no_lives": "¡Tu grupo se ha disuelto porque no le quedan vidas ni jugadores!",
+"ftbteams.kicked_no_lives": "¡Se ha expulsado a %s porque ha muerto y a tu grupo no le quedan vidas!",
+"ftbteams.lost_a_life": "¡Tu grupo ha perdido una vida! ¡Quedan %s / %s!",
+"ftbteams.message.added_stage": "Fase de equipo añadida: %s",
+"ftbteams.message.limited_lives": "¡A tu grupo le quedan %s / %s vidas!",
+"ftbteams.message.limited_lives.warn": "¡Si mueres, saldrás del grupo!",
+"ftbteams.message.no_team_stages": "Este equipo no tiene fases",
+"ftbteams.message.parse_failed": "No se ha podido interpretar el valor: %s",
+"ftbteams.message.property_not_editable": "¡La propiedad %s no se puede editar!",
+"ftbteams.message.removed_stage": "Fase de equipo quitada: %s",
+"ftbteams.message.set_property": "Propiedad %s cambiada a %s",
+"ftbteams.message.team_stages_header": "%s fase(s) de este equipo:",
+"ftbteams.out_of_lives": "¡A tu grupo no le quedan vidas! ¡No puede invitar a nadie más!",
+"ftbteams.party_full": "No se pueden añadir jugadores: ¡tu grupo está lleno! El máximo es de %s miembro(s)",
+"ftbteams.team_already_exists": "¡El equipo %s ya existe!",
+"ftbteamsconfig.ftbteams.color": "Color",
+"key.categories.ftbteams": "FTB Teams"
+}

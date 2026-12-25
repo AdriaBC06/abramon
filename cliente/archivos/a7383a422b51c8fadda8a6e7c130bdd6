@@ -1,0 +1,20 @@
+{
+"app.kirrisphone.blockgram": "Blockgram",
+"app.kirrisphone.blocktok": "BlockTok",
+"app.kirrisphone.map": "BlockMaps",
+"blockgram.kirrisphone.format_horizontal": "Horizontal",
+"blockgram.kirrisphone.format_vertical": "Vertical",
+"blockgram.kirrisphone.posts": "publicaciones",
+"blockgram.kirrisphone.report_spam": "Spam",
+"chat.kirrisphone.attach_emoji": "Emoji",
+"config.kirrisphone.title": "Kirri's Phone",
+"health.kirrisphone.total": "Total: %s",
+"itemGroup.kirrisphone": "Kirri's Phone",
+"key.categories.kirrisphone": "Kirri's Phone",
+"messages.kirrisphone.admin": "Admin",
+"pose.kirrisphone.normal": "Normal",
+"ringtone.kirrisphone.creeper": "Creeper Bit",
+"ringtone.kirrisphone.nether": "El Nether",
+"settings.kirrisphone.general": "General",
+"settings.kirrisphone.tone_pling": "Pling"
+}

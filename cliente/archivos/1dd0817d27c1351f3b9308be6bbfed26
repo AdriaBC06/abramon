@@ -1,0 +1,4 @@
+type=item
+items=compass
+texture=brujula_pikachu
+components.~custom_data.servidor.cosmetico=brujula_pikachu

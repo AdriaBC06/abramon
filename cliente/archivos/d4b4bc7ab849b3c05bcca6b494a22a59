@@ -1,0 +1,12 @@
+{
+"modmenu.descriptionTranslation.skinlayers3d": "Dibuja la capa de la skin del jugador en 3D",
+"text.skinlayers.applySodiumWorkaround.enable": "Solución para Sodium",
+"text.skinlayers.applySodiumWorkaround.enable.tooltip": "Solución para versiones de Sodium que invierten los lados del cubo. Activa esto solo si usas Sodium y notas problemas visuales con los lados de las capas de la skin faltando.",
+"text.skinlayers.compatibilityMode.enable": "Modo de compatibilidad",
+"text.skinlayers.compatibilityMode.enable.tooltip": "Método alternativo para dibujar las capas, puede solucionar problemas de compatibilidad con otros mods",
+"text.skinlayers.irisCompatibilityMode.enable": "Modo de compatibilidad con Iris",
+"text.skinlayers.irisCompatibilityMode.enable.tooltip": "Método alternativo para dibujar las capas. Corrige sombras o colores extraños al usar shaders Iris. Activa esta opción solo si es necesario. Puede romper las conexiones en las esquinas.",
+"text.skinlayers.tab.heads": "Cabezas de jugadores",
+"text.skinlayers.tab.other": "Otros ajustes",
+"text.skinlayers.tab.player": "Jugadores"
+}

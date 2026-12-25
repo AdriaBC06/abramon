@@ -1,0 +1,11 @@
+{
+"config.patapoke.animation_length": "Duración de la animación (segundos)",
+"config.patapoke.cooldown": "Espera (segundos)",
+"config.patapoke.friendship_gain": "Amistad por caricia",
+"config.patapoke.title": "Pet a Poke",
+"message.patapoke.petting.busy": "Este Pokémon está ocupado ahora mismo.",
+"message.patapoke.petting.friendship_gain": "¡Tu amistad con tu compañero ha subido %s!",
+"message.patapoke.petting.not_owner": "Solo puedes acariciar a tus propios Pokémon.",
+"message.patapoke.petting.unavailable": "Tu Pokémon aún no quiere que lo acaricien.",
+"patapoke.ui.interact.pet": "Acariciar"
+}

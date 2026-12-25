@@ -1,0 +1,16 @@
+{
+"matthiesen_core.configuration.common.configVersion": "Versión de la configuración",
+"matthiesen_core.configuration.common.data": "Configuración de datos",
+"matthiesen_core.configuration.common.data.button": "Editar",
+"matthiesen_core.configuration.common.data.maxPlayerAliases": "Máximo de alias por jugador",
+"matthiesen_core.configuration.common.data.tooltip": "Ajustes de la gestión de datos de Matthiesen Core.",
+"matthiesen_core.configuration.common.permissions": "Configuración de permisos",
+"matthiesen_core.configuration.common.permissions.button": "Editar",
+"matthiesen_core.configuration.common.permissions.luckpermsPermissionValidatorEnabled": "Activar los permisos de LuckPerms",
+"matthiesen_core.configuration.common.permissions.luckpermsPermissionValidatorEnabled.tooltip": "Si está activado, Matthiesen Core usa los permisos de LuckPerms cuando está instalado en el servidor. Si no, usa el sistema del cargador o el VanillaPermissionValidator si no hay otro. Solo importa si LuckPerms está instalado; si no, se ignora.",
+"matthiesen_core.configuration.common.permissions.tooltip": "Ajustes de la gestión de permisos de Matthiesen Core.",
+"matthiesen_core.configuration.section.matthiesen.core.common.toml": "Configuración común de Matthiesen Core",
+"matthiesen_core.configuration.section.matthiesen.core.common.toml.title": "Configuración común de Matthiesen Core",
+"matthiesen_core.configuration.title": "Configuración de Matthiesen Core",
+"matthiesen_core.creative_tab.section.misc": "Matthiesen Core: varios"
+}

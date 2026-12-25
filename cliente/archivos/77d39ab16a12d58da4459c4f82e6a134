@@ -1,0 +1,5 @@
+{
+"modifier.cloth-config.ctrl": "Ctrl + %s",
+"text.cloth-config.search": "Buscar...",
+"text.cloth-config.value": "Valor: %s"
+}

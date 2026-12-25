@@ -1,0 +1,23 @@
+{
+"faststats.consent.additional_metrics": "Métricas adicionales:",
+"faststats.consent.additional_metrics.disabled": "Métricas adicionales (desactivadas):",
+"faststats.consent.default_metrics": "Métricas predeterminadas",
+"faststats.consent.default_metrics.disabled": "Métricas predeterminadas (desactivadas)",
+"faststats.consent.description": "%1$s recoge estadísticas de uso y errores anónimos.\nDejar activadas las métricas y el registro de errores ayuda a los desarrolladores a mejorar sus mods.\n\nSi sospechas que un desarrollador recoge datos personales o se salta la opción de no participar,\ndenúncialo en: %2$s\n\nPolítica de privacidad: %3$s",
+"faststats.consent.error_tracking": "Registro de errores",
+"faststats.consent.error_tracking.disabled": "Registro de errores (desactivado)",
+"faststats.consent.installed_mods": "> Mods instalados que usan FastStats:",
+"faststats.consent.learn_more": "Más información: %s",
+"faststats.consent.learn_more.link": "¿Qué datos se recogen?",
+"faststats.consent.link.info": "Datos",
+"faststats.consent.link.mods": "Mods",
+"faststats.consent.link.privacy": "Privacidad",
+"faststats.consent.link.report": "Informar",
+"faststats.consent.select_all": "Seleccionar todo",
+"faststats.consent.submit_additional_metrics": "Enviar métricas adicionales (las define el desarrollador)",
+"faststats.consent.submit_errors": "Enviar errores (ayuda a corregir fallos en los mods)",
+"faststats.consent.submit_metrics": "Enviar métricas",
+"faststats.consent.summary": "Las métricas y los errores anónimos ayudan a mejorar los mods.",
+"faststats.consent.title": "Métricas de FastStats",
+"faststats.consent.unselect_all": "Deseleccionar todo"
+}

@@ -1,0 +1,6 @@
+{
+"config.dynamic_fps.category.general": "General",
+"config.dynamic_fps.category.invisible": "Invisible",
+"config.dynamic_fps.idle_condition_vanilla": "Minecraft",
+"toast.dynamic_fps.http_error": "No se ha podido descargar la biblioteca"
+}

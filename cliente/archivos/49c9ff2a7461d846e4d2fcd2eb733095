@@ -1,0 +1,10 @@
+{
+"item.patchouli:intro_book.name": "Patchouli",
+"item.patchouli:pamphlet.landing": "Un folleto de prueba: un libro con una sola categoría.",
+"item.patchouli:pamphlet.name": "Folleto de prueba",
+"patchouli.gui.lexicon.button.editor": "Editor",
+"patchouli.gui.lexicon.button.toggle_mock_header": "Activar o desactivar cabecera de prueba",
+"patchouli.gui.lexicon.history": "Historial de lectura",
+"patchouli.networking.open_book.failed": "No se ha podido abrir el libro %s",
+"patchouli.networking.reload_contents.failed": "No se ha podido recargar el contenido %S"
+}

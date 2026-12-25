@@ -1,0 +1,17 @@
+{
+"option.libgui.darkmode": "Modo oscuro",
+"options.libgui.libgui_settings": "Ajustes de LibGui",
+"widget.libgui.item_slot.narration.title": "Hueco de objeto %s de %s",
+"widget.libgui.labeled_slider.narration.title": "Deslizador %s: en %s, entre %s y %s",
+"widget.libgui.scroll_bar.narration.title": "Barra de desplazamiento",
+"widget.libgui.slider.narration.title": "Deslizador: en %s, entre %s y %s",
+"widget.libgui.slider.narration.usage": "Muévelo arrastrando o con las flechas",
+"widget.libgui.tab.narration.position": "Pestaña %s de %s",
+"widget.libgui.tab.narration.title": "Pestaña de %s",
+"widget.libgui.text_field.narration.suggestion": "Sugerencia: %s",
+"widget.libgui.text_field.narration.title": "Campo de texto: %s",
+"widget.libgui.toggle_button.narration.named": "Botón de alternar: %s (%s)",
+"widget.libgui.toggle_button.narration.off": "Desactivado",
+"widget.libgui.toggle_button.narration.on": "Activado",
+"widget.libgui.toggle_button.narration.unnamed": "Botón de alternar: %s"
+}

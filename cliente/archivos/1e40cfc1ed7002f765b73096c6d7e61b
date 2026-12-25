@@ -1,0 +1,20 @@
+{
+"gui.xaero_armour_main_hand": "Objeto de la mano principal",
+"gui.xaero_armour_off_hand": "Objeto de la mano secundaria",
+"gui.xaero_armour_status": "Estado de equipamiento",
+"gui.xaero_better_pvp_server_profiles": "Ajustes del servidor de Better PVP",
+"gui.xaero_entity_info_potion_effects": "Efectos de pociones (sólo SP)",
+"gui.xaero_entity_info_potion_effects_scale": "Escala de efectos de pociones",
+"gui.xaero_entity_tooltip_settings": "Ajustes de descripción de objetos",
+"gui.xaero_held_centered_position": "Objetos en mano al centrar",
+"gui.xaero_held_centered_position_hotbar": "Barra de objetos",
+"gui.xaero_held_centered_position_screen_edges": "Bordes",
+"gui.xaero_item_tooltip": "Descripción del objeto",
+"gui.xaero_item_tooltip_min_lines": "Líneas mínimas",
+"gui.xaero_item_tooltip_time": "Mostrar durante",
+"gui.xaero_no_durability": "Ninguno",
+"gui.xaero_potion_effects_blink": "Parpadear al agotarse",
+"gui.xaero_potion_status": "Pociones activas",
+"gui.xaero_preset_social": "Social",
+"gui.xaero_sprint": "Sprint mejorado"
+}

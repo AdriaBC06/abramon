@@ -1,0 +1,946 @@
+{
+  "musica.intro": {
+    "sounds": [
+      {
+        "name": "servidor:musica/intro",
+        "stream": true
+      }
+    ]
+  },
+  "musica.titulo": {
+    "sounds": [
+      {
+        "name": "servidor:musica/titulo",
+        "stream": true
+      }
+    ]
+  },
+  "musica.laboratorio": {
+    "sounds": [
+      {
+        "name": "servidor:musica/laboratorio",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ciudad_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ciudad_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ciudad_noche": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ciudad_noche",
+        "stream": true
+      }
+    ]
+  },
+  "musica.gimnasio": {
+    "sounds": [
+      {
+        "name": "servidor:musica/gimnasio_bw",
+        "stream": true
+      }
+    ]
+  },
+  "musica.tienda": {
+    "sounds": [
+      {
+        "name": "servidor:musica/tienda",
+        "stream": true
+      }
+    ]
+  },
+  "musica.centro_pokemon": {
+    "sounds": [
+      {
+        "name": "servidor:musica/centro_pokemon",
+        "stream": true
+      }
+    ]
+  },
+  "musica.gimnasio_ambiente": {
+    "sounds": [
+      {
+        "name": "servidor:musica/gimnasio_ambiente",
+        "stream": true
+      }
+    ]
+  },
+  "musica.gimnasio_lgpe": {
+    "sounds": [
+      {
+        "name": "servidor:musica/gimnasio_lgpe",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_entrenador": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_entrenador1",
+        "stream": true
+      },
+      {
+        "name": "servidor:musica/combate_entrenador2",
+        "stream": true
+      },
+      {
+        "name": "servidor:musica/combate_entrenador3",
+        "stream": true
+      },
+      {
+        "name": "servidor:musica/combate_entrenador4",
+        "stream": true
+      },
+      {
+        "name": "servidor:musica/combate_entrenador5",
+        "stream": true
+      },
+      {
+        "name": "servidor:musica/combate_entrenador6",
+        "stream": true
+      },
+      {
+        "name": "servidor:musica/combate_entrenador7",
+        "stream": true
+      }
+    ]
+  },
+  "musica.torre_aurora": {
+    "sounds": [
+      {
+        "name": "servidor:musica/torre_aurora",
+        "stream": true
+      }
+    ]
+  },
+  "musica.arena": {
+    "sounds": [
+      {
+        "name": "servidor:musica/arena",
+        "stream": true
+      }
+    ]
+  },
+  "musica.lumiose_magenta": {
+    "sounds": [
+      {
+        "name": "servidor:musica/lumiose_magenta",
+        "stream": true
+      }
+    ]
+  },
+  "musica.jubilife_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/jubilife_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.my_home": {
+    "sounds": [
+      {
+        "name": "servidor:musica/my_home",
+        "stream": true
+      }
+    ]
+  },
+  "musica.post_town": {
+    "sounds": [
+      {
+        "name": "servidor:musica/post_town",
+        "stream": true
+      }
+    ]
+  },
+  "musica.dewford": {
+    "sounds": [
+      {
+        "name": "servidor:musica/dewford",
+        "stream": true
+      }
+    ]
+  },
+  "musica.home_sv": {
+    "sounds": [
+      {
+        "name": "servidor:musica/home_sv",
+        "stream": true
+      }
+    ]
+  },
+  "musica.apple_woods": {
+    "sounds": [
+      {
+        "name": "servidor:musica/apple_woods",
+        "stream": true
+      }
+    ]
+  },
+  "musica.hearthome_noche": {
+    "sounds": [
+      {
+        "name": "servidor:musica/hearthome_noche",
+        "stream": true
+      }
+    ]
+  },
+  "musica.lets_go_school": {
+    "sounds": [
+      {
+        "name": "servidor:musica/lets_go_school",
+        "stream": true
+      }
+    ]
+  },
+  "musica.mossui": {
+    "sounds": [
+      {
+        "name": "servidor:musica/mossui",
+        "stream": true
+      }
+    ]
+  },
+  "musica.goldenrod": {
+    "sounds": [
+      {
+        "name": "servidor:musica/goldenrod",
+        "stream": true
+      }
+    ]
+  },
+  "musica.trainers_school": {
+    "sounds": [
+      {
+        "name": "servidor:musica/trainers_school",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta2_xy": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta2_xy",
+        "stream": true
+      }
+    ]
+  },
+  "musica.centro_pokemon_oras": {
+    "sounds": [
+      {
+        "name": "servidor:musica/centro_pokemon_oras",
+        "stream": true
+      }
+    ]
+  },
+  "musica.bosque_verde": {
+    "sounds": [
+      {
+        "name": "servidor:musica/bosque_verde",
+        "stream": true
+      }
+    ]
+  },
+  "musica.drenched_bluff": {
+    "sounds": [
+      {
+        "name": "servidor:musica/drenched_bluff",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta201_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta201_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.school_forest": {
+    "sounds": [
+      {
+        "name": "servidor:musica/school_forest",
+        "stream": true
+      }
+    ]
+  },
+  "musica.wedgehurst": {
+    "sounds": [
+      {
+        "name": "servidor:musica/wedgehurst",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta1_bw": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta1_bw",
+        "stream": true
+      }
+    ]
+  },
+  "musica.solaceon_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/solaceon_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.mt_travail": {
+    "sounds": [
+      {
+        "name": "servidor:musica/mt_travail",
+        "stream": true
+      }
+    ]
+  },
+  "musica.obsidian_fieldlands": {
+    "sounds": [
+      {
+        "name": "servidor:musica/obsidian_fieldlands",
+        "stream": true
+      }
+    ]
+  },
+  "musica.accumula": {
+    "sounds": [
+      {
+        "name": "servidor:musica/accumula",
+        "stream": true
+      }
+    ]
+  },
+  "musica.beach_spot": {
+    "sounds": [
+      {
+        "name": "servidor:musica/beach_spot",
+        "stream": true
+      }
+    ]
+  },
+  "musica.welcome_home": {
+    "sounds": [
+      {
+        "name": "servidor:musica/welcome_home",
+        "stream": true
+      }
+    ]
+  },
+  "musica.cherrygrove": {
+    "sounds": [
+      {
+        "name": "servidor:musica/cherrygrove",
+        "stream": true
+      }
+    ]
+  },
+  "musica.shaymin_village": {
+    "sounds": [
+      {
+        "name": "servidor:musica/shaymin_village",
+        "stream": true
+      }
+    ]
+  },
+  "musica.coiffure_clips": {
+    "sounds": [
+      {
+        "name": "servidor:musica/coiffure_clips",
+        "stream": true
+      }
+    ]
+  },
+  "musica.surf_dpp": {
+    "sounds": [
+      {
+        "name": "servidor:musica/surf_dpp",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta19_otono": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta19_otono",
+        "stream": true
+      }
+    ]
+  },
+  "musica.paniola_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/paniola_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.pokemon_paradise": {
+    "sounds": [
+      {
+        "name": "servidor:musica/pokemon_paradise",
+        "stream": true
+      }
+    ]
+  },
+  "musica.snack_time": {
+    "sounds": [
+      {
+        "name": "servidor:musica/snack_time",
+        "stream": true
+      }
+    ]
+  },
+  "musica.agate": {
+    "sounds": [
+      {
+        "name": "servidor:musica/agate",
+        "stream": true
+      }
+    ]
+  },
+  "musica.gym_lobby": {
+    "sounds": [
+      {
+        "name": "servidor:musica/gym_lobby",
+        "stream": true
+      }
+    ]
+  },
+  "musica.crimson_mirelands": {
+    "sounds": [
+      {
+        "name": "servidor:musica/crimson_mirelands",
+        "stream": true
+      }
+    ]
+  },
+  "musica.undella_verano": {
+    "sounds": [
+      {
+        "name": "servidor:musica/undella_verano",
+        "stream": true
+      }
+    ]
+  },
+  "musica.poke_mart_hgss": {
+    "sounds": [
+      {
+        "name": "servidor:musica/poke_mart_hgss",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta1_xy": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta1_xy",
+        "stream": true
+      }
+    ]
+  },
+  "musica.poco_path": {
+    "sounds": [
+      {
+        "name": "servidor:musica/poco_path",
+        "stream": true
+      }
+    ]
+  },
+  "musica.amity_square": {
+    "sounds": [
+      {
+        "name": "servidor:musica/amity_square",
+        "stream": true
+      }
+    ]
+  },
+  "musica.heahea_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/heahea_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.musical_theater": {
+    "sounds": [
+      {
+        "name": "servidor:musica/musical_theater",
+        "stream": true
+      }
+    ]
+  },
+  "musica.mesagoza": {
+    "sounds": [
+      {
+        "name": "servidor:musica/mesagoza",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta101": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta101",
+        "stream": true
+      }
+    ]
+  },
+  "musica.pewter": {
+    "sounds": [
+      {
+        "name": "servidor:musica/pewter",
+        "stream": true
+      }
+    ]
+  },
+  "musica.treasure_town": {
+    "sounds": [
+      {
+        "name": "servidor:musica/treasure_town",
+        "stream": true
+      }
+    ]
+  },
+  "musica.hauoli_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/hauoli_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.sootopolis": {
+    "sounds": [
+      {
+        "name": "servidor:musica/sootopolis",
+        "stream": true
+      }
+    ]
+  },
+  "musica.violet": {
+    "sounds": [
+      {
+        "name": "servidor:musica/violet",
+        "stream": true
+      }
+    ]
+  },
+  "musica.baram_town": {
+    "sounds": [
+      {
+        "name": "servidor:musica/baram_town",
+        "stream": true
+      }
+    ]
+  },
+  "musica.sandgem_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/sandgem_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta1_sm": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta1_sm",
+        "stream": true
+      }
+    ]
+  },
+  "musica.salon_swsh": {
+    "sounds": [
+      {
+        "name": "servidor:musica/salon_swsh",
+        "stream": true
+      }
+    ]
+  },
+  "musica.icirrus": {
+    "sounds": [
+      {
+        "name": "servidor:musica/icirrus",
+        "stream": true
+      }
+    ]
+  },
+  "musica.veilstone_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/veilstone_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.poke_pelago": {
+    "sounds": [
+      {
+        "name": "servidor:musica/poke_pelago",
+        "stream": true
+      }
+    ]
+  },
+  "musica.vermilion": {
+    "sounds": [
+      {
+        "name": "servidor:musica/vermilion",
+        "stream": true
+      }
+    ]
+  },
+  "musica.konikoni_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/konikoni_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.los_platos": {
+    "sounds": [
+      {
+        "name": "servidor:musica/los_platos",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta228_noche": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta228_noche",
+        "stream": true
+      }
+    ]
+  },
+  "musica.surf_xy": {
+    "sounds": [
+      {
+        "name": "servidor:musica/surf_xy",
+        "stream": true
+      }
+    ]
+  },
+  "musica.lilycove": {
+    "sounds": [
+      {
+        "name": "servidor:musica/lilycove",
+        "stream": true
+      }
+    ]
+  },
+  "musica.menu_colosseum": {
+    "sounds": [
+      {
+        "name": "servidor:musica/menu_colosseum",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta29": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta29",
+        "stream": true
+      }
+    ]
+  },
+  "musica.laverre": {
+    "sounds": [
+      {
+        "name": "servidor:musica/laverre",
+        "stream": true
+      }
+    ]
+  },
+  "musica.ruta209_noche": {
+    "sounds": [
+      {
+        "name": "servidor:musica/ruta209_noche",
+        "stream": true
+      }
+    ]
+  },
+  "musica.nectar_meadow": {
+    "sounds": [
+      {
+        "name": "servidor:musica/nectar_meadow",
+        "stream": true
+      }
+    ]
+  },
+  "musica.kagome_verano": {
+    "sounds": [
+      {
+        "name": "servidor:musica/kagome_verano",
+        "stream": true
+      }
+    ]
+  },
+  "musica.canalave_dia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/canalave_dia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.menu": {
+    "sounds": [
+      {
+        "name": "servidor:musica/menu_colosseum",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_misty": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_misty",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_brock": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_brock",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_hatsune_miku": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_hatsune_miku",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_kirby": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_kirby",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_saitama": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_saitama",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_sans": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_sans",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_alto_mando1_valeria": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_alto_mando1_valeria",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_danganronpa": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_danganronpa",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_canari_za": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_canari_za",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_marnie_galar": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_marnie_galar",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_veyra": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_veyra",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_lilette_za": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_lilette_za",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_nemona_paldea": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_nemona_paldea",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_steel_ball_run": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_steel_ball_run",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_rojo_azul": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_rojo_azul",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_maximo_steven": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_maximo_steven",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_lance": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_lance",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_cynthia": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_cynthia",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_femme_soule": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_femme_soule",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_tung_tung_tung_sahur": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_tung_tung_tung_sahur",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_johnny_silverhand": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_johnny_silverhand",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_futaba": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_futaba",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_joker_p5": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_joker_p5",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_miles_morales": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_miles_morales",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_shadow": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_shadow",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_freddy": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_freddy",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_kiryu": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_kiryu",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_majima": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_majima",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_zombi_pvz": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_zombi_pvz",
+        "stream": true
+      }
+    ]
+  },
+  "musica.combate_kagamine": {
+    "sounds": [
+      {
+        "name": "servidor:musica/combate_kagamine",
+        "stream": true
+      }
+    ]
+  }
+}

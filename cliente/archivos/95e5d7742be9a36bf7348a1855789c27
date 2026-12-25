@@ -1,0 +1,12 @@
+{
+"text.autoconfig.chat_heads.option.detectNameAliases": "Autodetectar alias de nombre",
+"text.autoconfig.chat_heads.option.detectNameAliases.@Tooltip": "Esto va a buscar respuestas a los comandos /realname en\nservidores con EssentialsX y va a agregar un alias automáticamente.",
+"text.autoconfig.chat_heads.option.drawShadow": "Dibujar sombra",
+"text.autoconfig.chat_heads.option.renderPosition": "Posición de dibujado",
+"text.autoconfig.chat_heads.option.renderPosition.@Tooltip": "Dónde dibujar las cabezas en el chat\n\nNota: \"Antes del Nombre\" puede ser incompatible con algunos mods.\nPara Caxton y Modern UI, se usará automáticamente \"Antes de la Línea\".",
+"text.autoconfig.chat_heads.option.renderPosition.BEFORE_LINE": "Antes de la línea",
+"text.autoconfig.chat_heads.option.renderPosition.BEFORE_NAME": "Antes del nombre",
+"text.autoconfig.chat_heads.option.threeDeeNess": "Efecto 3D",
+"text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "Dibuja la capa del sombrero un poco más grande\npara que las caras del chat se vean menos planas.\nEsto puede causar algunos problemas de dibujado.",
+"text.autoconfig.chat_heads.title": "Chat Heads"
+}
