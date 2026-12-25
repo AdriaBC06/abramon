@@ -13,7 +13,7 @@
 
   let D;
   try {
-    const r = await fetch("datos/pokedex.json?v=ffe38586");
+    const r = await fetch("datos/pokedex.json?v=37d1271b");
     if (!r.ok) throw 0;
     D = await r.json();
   } catch {
@@ -142,6 +142,25 @@
     : `<details><summary>${t} (${l.length})</summary>${l.map(aparicion).join("")}</details>`) : "";
   const enlace = (e, txt) => `<a class="evo" href="#${reg.id}/${e.c}"><span class="sp" data-sp="${e.i}"></span><span><b>${esc(e.nom)}</b><small>${txt}</small></span></a>`;
   const evoTxt = (t, s) => esc(t) + (s >= 0 ? `, en: ${C[s].slice(0, 5).map(v => esc(B[v][0])).join(", ")}${C[s].length > 5 ? ` y ${C[s].length - 5} biomas más` : ""}` : "");
+  // ---- movimientos (en un archivo aparte, que se carga después para no retrasar la lista)
+  let M = null, forma = 0;
+  const verMov = { n: leer("abramon-mov-n") !== "0", t: leer("abramon-mov-t") === "1" };   // qué lista está abierta se recuerda entre fichas
+  const fila = (i, nv) => {
+    const [n, t, cat, pot, prec, pp, desc] = M.movs[i];
+    return `<details class="mv${nv === undefined ? " mt" : ""}"><summary>${nv === undefined ? "" : `<span class="nv">${nv || "Evo."}</span>`}<span class="mn">${esc(n)}</span><span class="tipo t-${t}">${esc(D.tipos[t])}</span><span class="v">${pot || "—"}</span><span class="v">${prec || "—"}</span></summary>`
+      + `<p>${esc(desc)}</p><p class="suave">${esc(cat)} · ${pp} PP</p></details>`;
+  };
+  const lista2 = (k, titulo, filas, nota) => `<details class="movs" data-mov="${k}"${verMov[k] ? " open" : ""}><summary>${titulo} (${filas.length})</summary>${nota}`
+    + (filas.length ? `<div class="mv cab3${k === "t" ? " mt" : ""}" aria-hidden="true">${k === "t" ? "" : "<span>Nivel</span>"}<span>Movimiento</span><span>Tipo</span><span class="v">Pot.</span><span class="v">Prec.</span></div>${filas.join("")}` : "<p>Ninguno.</p>") + "</details>";
+  function movimientos(e) {
+    if (!M) return "<p>Cargando…</p>";
+    if (M.error) return "<p>No se han podido cargar. Recarga la página.</p>";
+    const a = M.fichas[e.id], otras = a[2], [nivel, mt] = forma ? otras[forma].slice(1) : a;
+    return (otras ? `<select class="campo" id="mov-f" aria-label="Forma">${otras.map((o, i) => `<option value="${i}"${i === forma ? " selected" : ""}>${esc(i ? o[0] : o)}</option>`).join("")}</select>` : "")
+      + '<p class="suave">Pulsa un movimiento para ver qué hace.</p>'
+      + lista2("n", "Por nivel", nivel.map(([n, i]) => fila(i, n)), "")
+      + lista2("t", "Por MT", mt.map(i => fila(i)), '<p class="suave">Todas las que puede aprender. En el servidor las MT van rotando en la tienda Discos y MT, y no todas salen a la venta.</p>');
+  }
   function regiones(e) {
     const r = cuentaEn[e.k];
     if (e.esp) return `<p>No hace falta para el 100 % de los logros: ${esc(e.m)} cuenta por encima.</p>`;
@@ -167,6 +186,7 @@
       + (e.pr.length || e.ev.length ? "<h3>Evolución</h3>" + e.pr.map(i => enlace(F[i], "Evoluciona a " + esc(e.m) + ": " + F[i].ev.filter(v => v[0] === e.id).slice(0, 2).map(v => evoTxt(v[1], v[2])).join(" · o "))).join("")
         + e.ev.map(([i, t, s]) => enlace(F[i], evoTxt(t, s))).join("") : "")
       + (otras.length ? "<h3>Otras formas</h3>" + otras.map(x => enlace(x, x.t.map(t => esc(D.tipos[t])).join(" y "))).join("") : "")
+      + `<h3>Movimientos</h3><div id="movs">${movimientos(e)}</div>`
       + "<h3>Logros de la Pokédex</h3>" + regiones(e)
       + "<h3>Estadísticas base</h3>" + e.st.map((v, i) => `<div class="stat"><span>${nom[i]}</span><b>${v}</b><span class="barra"><i data-w="${Math.min(100, v / 2)}"></i></span></div>`).join("")
       + `<h3>Datos</h3><dl class="datos"><div><dt>Habilidades</dt><dd>${e.ha.map(([h, o]) => esc(h) + (o ? " (oculta)" : "")).join("<br>")}</dd></div><div><dt>Grupo huevo</dt><dd>${e.hu.map(esc).join(", ") || "—"}</dd></div>`
@@ -181,7 +201,9 @@
     const [r, c] = decodeURIComponent(location.hash.slice(1)).split("/");
     const nr = REG[r] || reg, ne = porClave.get(c) || (r && !REG[r] && porClave.get(r)) || null;
     if (nr !== reg || inicial) { reg = nr; guardar("abramon-reg", reg.id); pintarLista(); }
+    const antes = abierta;
     abierta = ne || (movil.matches ? null : F[reg.lista[0][0]]);
+    if (abierta !== antes) forma = 0;
     document.querySelectorAll(".pk.act").forEach(p => p.classList.remove("act"));
     if (abierta) document.querySelector(`.pk[data-c="${CSS.escape(abierta.c)}"]`)?.classList.add("act");
     pintarProg(); ficha(); $("#ficha").scrollTop = 0;
@@ -202,6 +224,8 @@
     else if (t.dataset.mas) t.parentNode.innerHTML = biomas(+t.dataset.mas, 999);
     else if (t.dataset.bio) { $("#f-b").value = t.dataset.bio; $("#f-q").value = ""; pintarLista(); if (movil.matches) cerrar(); $("#lista").scrollIntoView({ block: "start" }); }
   };
+  $("#ficha").onchange = ev => { if (ev.target.id === "mov-f") { forma = +ev.target.value; $("#movs").innerHTML = movimientos(abierta); $("#mov-f").focus(); } };
+  $("#ficha").addEventListener("toggle", ev => { const k = ev.target.dataset.mov; if (k) { verMov[k] = ev.target.open; guardar("abramon-mov-" + k, ev.target.open ? "1" : "0"); } }, true);
   let espera;
   $("#f-q").oninput = () => { clearTimeout(espera); espera = setTimeout(pintarLista, 120); };
   for (const s of ["#f-t", "#f-b", "#f-o"]) $(s).onchange = pintarLista;
@@ -216,4 +240,10 @@
     previo = new Set(tengo); tengo = new Set(v); guardar("abramon-dex", v.join(",")); $("#dlg").close(); aviso(`Lista cargada: ${v.length} registrados`); pintarLista(); refrescar();
   };
   ruta(true);
+  try {
+    const r = await fetch("datos/movimientos.json?v=37d1271b");
+    if (!r.ok) throw 0;
+    M = await r.json();
+  } catch { M = { error: true }; }
+  if (abierta) $("#movs").innerHTML = movimientos(abierta);
 })();
