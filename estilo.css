@@ -160,5 +160,9 @@ main > .entrada + .puertas { margin-top: 28px; }
 .faq { max-width: 860px; } .faq details { background: var(--panel); border: 2px solid var(--borde); border-radius: 12px; margin: 8px 0; padding: 0 18px; } .faq details[open] { border-color: var(--oro); } .faq summary { padding: 13px 0; font-size: 17px; } .faq details p { margin: 0 0 16px; }
 /* Amistad y romance (web_vecinos.py) */
 .vecinos { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin: 16px 0 34px; }
-.vecino { background: var(--panel); border: 2px solid var(--borde); border-radius: 14px; padding: 16px 12px; text-align: center; }
+.vecino { display: block; color: var(--texto); text-decoration: none; background: var(--panel); border: 2px solid var(--borde); border-radius: 14px; padding: 16px 12px; text-align: center; }
 .vecino img { width: 64px; height: 128px; image-rendering: pixelated; } .vecino h3 { margin: 8px 0 4px; font-size: 18px; font-weight: 800; } .vecino p { margin: 0; font-size: 14px; color: var(--suave); } .vecino p b { color: var(--texto); }
+.vecino:hover { border-color: var(--oro); } .vecino[aria-current] { border-color: var(--oro); background: var(--panel2); } #ver { scroll-margin-top: 80px; } #todos { margin: 0 0 4px; }
+.cara { width: 24px; height: 24px; border: 2px solid #1a1238; background: #cfc8f2 -10px 0 / 40px 80px no-repeat; image-rendering: pixelated; z-index: 2; } .mundo .cara { border-radius: 5px; } .cara:hover { border-color: var(--oro); z-index: 3; }
+.elegida .cara:not(.on) { opacity: .45; } .cara.on { width: 48px; height: 48px; background-size: 88px 176px; background-position: -22px 0; border: 2px solid #fff; box-shadow: 0 0 0 3px #1a1238, 0 0 0 7px #ff3d57; z-index: 4; }
+@media (max-width: 940px) { .cara:not(.on) { width: 16px; height: 16px; border-width: 1px; background-size: 28px 56px; background-position: -7px 0; } }
