@@ -13,7 +13,7 @@
 
   let D;
   try {
-    const r = await fetch("datos/pokedex.json?v=37d1271b");
+    const r = await fetch("datos/pokedex.json?v=791118f5");
     if (!r.ok) throw 0;
     D = await r.json();
   } catch {
@@ -144,22 +144,23 @@
   const evoTxt = (t, s) => esc(t) + (s >= 0 ? `, en: ${C[s].slice(0, 5).map(v => esc(B[v][0])).join(", ")}${C[s].length > 5 ? ` y ${C[s].length - 5} biomas más` : ""}` : "");
   // ---- movimientos (en un archivo aparte, que se carga después para no retrasar la lista)
   let M = null, forma = 0;
-  const verMov = { n: leer("abramon-mov-n") !== "0", t: leer("abramon-mov-t") === "1" };   // qué lista está abierta se recuerda entre fichas
+  const verMov = { n: leer("abramon-mov-n") !== "0", t: leer("abramon-mov-t") === "1", h: leer("abramon-mov-h") === "1" };   // qué lista está abierta se recuerda entre fichas
   const fila = (i, nv) => {
     const [n, t, cat, pot, prec, pp, desc] = M.movs[i];
     return `<details class="mv${nv === undefined ? " mt" : ""}"><summary>${nv === undefined ? "" : `<span class="nv">${nv || "Evo."}</span>`}<span class="mn">${esc(n)}</span><span class="tipo t-${t}">${esc(D.tipos[t])}</span><span class="v">${pot || "—"}</span><span class="v">${prec || "—"}</span></summary>`
       + `<p>${esc(desc)}</p><p class="suave">${esc(cat)} · ${pp} PP</p></details>`;
   };
   const lista2 = (k, titulo, filas, nota) => `<details class="movs" data-mov="${k}"${verMov[k] ? " open" : ""}><summary>${titulo} (${filas.length})</summary>${nota}`
-    + (filas.length ? `<div class="mv cab3${k === "t" ? " mt" : ""}" aria-hidden="true">${k === "t" ? "" : "<span>Nivel</span>"}<span>Movimiento</span><span>Tipo</span><span class="v">Pot.</span><span class="v">Prec.</span></div>${filas.join("")}` : "<p>Ninguno.</p>") + "</details>";
+    + (filas.length ? `<div class="mv cab3${k === "n" ? "" : " mt"}" aria-hidden="true">${k === "n" ? "<span>Nivel</span>" : ""}<span>Movimiento</span><span>Tipo</span><span class="v">Pot.</span><span class="v">Prec.</span></div>${filas.join("")}` : "<p>Ninguno.</p>") + "</details>";
   function movimientos(e) {
     if (!M) return "<p>Cargando…</p>";
     if (M.error) return "<p>No se han podido cargar. Recarga la página.</p>";
-    const a = M.fichas[e.id], otras = a[2], [nivel, mt] = forma ? otras[forma].slice(1) : a;
+    const a = M.fichas[e.id], otras = a[3], [nivel, mt, huevo] = forma ? otras[forma].slice(1) : a;
     return (otras ? `<select class="campo" id="mov-f" aria-label="Forma">${otras.map((o, i) => `<option value="${i}"${i === forma ? " selected" : ""}>${esc(i ? o[0] : o)}</option>`).join("")}</select>` : "")
       + '<p class="suave">Pulsa un movimiento para ver qué hace.</p>'
       + lista2("n", "Por nivel", nivel.map(([n, i]) => fila(i, n)), "")
-      + lista2("t", "Por MT", mt.map(i => fila(i)), '<p class="suave">Todas las que puede aprender. En el servidor las MT van rotando en la tienda Discos y MT, y no todas salen a la venta.</p>');
+      + lista2("t", "Por MT", mt.map(i => fila(i)), '<p class="suave">Todas las que puede aprender. En el servidor las MT van rotando en la tienda Discos y MT, y no todas salen a la venta.</p>')
+      + lista2("h", "Movimientos huevo", huevo.map(i => fila(i)), huevo.length ? '<p class="suave">La cría nace con los que conozca cualquiera de sus padres. Más en la <a href="guia-crianza.html">guía de crianza</a>.</p>' : "");
   }
   function regiones(e) {
     const r = cuentaEn[e.k];
@@ -241,7 +242,7 @@
   };
   ruta(true);
   try {
-    const r = await fetch("datos/movimientos.json?v=37d1271b");
+    const r = await fetch("datos/movimientos.json?v=791118f5");
     if (!r.ok) throw 0;
     M = await r.json();
   } catch { M = { error: true }; }
