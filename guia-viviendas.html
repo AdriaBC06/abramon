@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14123a">
+<title>Viviendas · Cobblemon Abramon</title>
+<meta name="description" content="Comprar, vender y alquilar viviendas en Cobblemon Abramon: precios, cuánto suben de valor, inquilinos, edificios enteros, venta entre jugadores y /home.">
+<meta property="og:title" content="Viviendas · Cobblemon Abramon">
+<meta property="og:description" content="Comprar, vender y alquilar viviendas en Cobblemon Abramon: precios, cuánto suben de valor, inquilinos, edificios enteros, venta entre jugadores y /home.">
+<meta property="og:image" content="https://adriabc06.github.io/abramon/img/compartir.jpg">
+<link rel="icon" href="img/abra.png">
+<link rel="stylesheet" href="estilo.css?v=ffe38586">
+</head>
+<body class="">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cab">
+  <a class="marca" href="index.html"><img src="img/abra.png" alt="" width="38" height="38"><span>Cobblemon <b>Abramon</b></span></a>
+  <nav aria-label="Secciones">
+    <a href="index.html">Inicio</a>
+    <a href="pokedex.html">Pokédex</a>
+    <a href="tiendas.html">Tiendas</a>
+    <a href="guias.html" aria-current="page">Guías</a>
+    <a href="wiki.html">Wiki</a>
+    <a href="preguntas.html">Preguntas</a>
+  </nav>
+</header>
+<main id="contenido">
+<p class="migas"><a href="guias.html">Guías</a> / Viviendas</p>
+<h1>Viviendas</h1>
+<p class="entrada">Compra pisos y casas en la ciudad para vivir en ellos, esperar a que suban de valor o alquilarlos. Puedes tener todos los que quieras.</p>
+<div class="conindice">
+<nav class="indice" aria-label="En esta página"><a href="#comprar">Comprar</a><a href="#vivir">Vivir en ella</a><a href="#varias">Tener varias</a><a href="#valor">Ganar valor</a><a href="#alquilar">Alquilarla</a><a href="#cuentas">¿Valor o alquiler?</a><a href="#edificio">Un edificio entero</a><a href="#vender">Vender</a><a href="#jugadores">Entre jugadores</a><a href="#comandos">Comandos</a></nav>
+<div class="texto">
+<h2 id="comprar">Comprar</h2>
+<div class="tabla"><table>
+<tr><th>Tipo</th><th>Cuántas hay</th><th>Precio</th></tr>
+<tr><td>Piso</td><td>545</td><td>150.000 ₽</td></tr>
+<tr><td>Piso en primera fila de la Torre Aurora</td><td>14</td><td>225.000 ₽</td></tr>
+<tr><td>Casa adosada</td><td>11</td><td>De 290.000 a 395.000 ₽</td></tr>
+<tr><td>Casa con jardín</td><td>2</td><td>450.000 ₽</td></tr>
+</table></div>
+<ol>
+<li>Ve a la <b>Inmobiliaria</b>, en la zona de tiendas, o escribe <code>/vivienda menu</code>. Te enseña las libres y te lleva a la puerta de la que quieras ver.</li>
+<li>Delante de su cartel, escribe <code>/vivienda comprar</code>. La primera también puedes comprarla desde la Inmobiliaria.</li>
+</ol>
+<h2 id="vivir">Vivir en ella</h2>
+<p>Dentro puedes poner y quitar lo que quieras. La fachada y la escalera común no se tocan. No se pueden usar TNT, lava, fuego ni pistones.</p>
+<ul>
+<li>Puedes poner una <b>Waystone</b> dentro.</li>
+<li>La <a href="tiendas.html#muebles">Terminal de compras</a> (20.000 ₽) abre todas las tiendas sin salir de casa.</li>
+<li><code>/vivienda invitar jugador</code> le deja construir y abrir cofres. Caben 4 invitados por vivienda. <code>/vivienda echar jugador</code> se lo quita.</li>
+<li><code>/vivienda visitas si</code> deja entrar a mirar a todo el mundo, sin tocar nada.</li>
+</ul>
+<h2 id="varias">Tener varias</h2>
+<p>Las propiedades se numeran por orden de compra. <code>/vivienda info</code> te enseña la lista con lo que vale cada una.</p>
+<ul>
+<li><code>/home</code> te lleva a tu residencia, y <code>/home 2</code> a la segunda que compraste.</li>
+<li><code>/vivienda nombre 2 Playa</code> le pone nombre, y entonces también vale <code>/home Playa</code>.</li>
+<li><code>/vivienda residencia 2</code> cambia en cuál resides.</li>
+</ul>
+<h2 id="valor">Ganar valor</h2>
+<p>Cada día que entres al servidor, cada propiedad gana entre un <b>1 y un 2 %</b> de lo que pagaste por ella. No tiene tope. Se suma a las 00:00, hora de Madrid. Los días que no entras no cuentan.</p>
+<p>Un piso de 150.000 ₽ gana entre 1.500 y 3.000 ₽ por día. Con diez días vale unos 172.500 ₽.</p>
+<p>Las compradas antes del 25 de diciembre de 2026 no ganan valor ni se alquilan.</p>
+<h2 id="alquilar">Alquilarla</h2>
+<p>Con <code>/vivienda alquilar</code> se muda un vecino, que se verá dentro a partir del próximo reinicio. Mientras viva ahí cobras una renta y la vivienda no gana valor. Lo que ya había ganado no se pierde.</p>
+<ul>
+<li>El primer día, la renta es el <b>1 %</b> de lo que pagaste: 1.500 ₽ por un piso de 150.000 ₽.</li>
+<li>Cada 7 días cobrados sube un <b>10 %</b> de la renta inicial: 1.500, 1.650, 1.800…</li>
+<li>Solo se cobran los días que entras. Llega sola a tu cuenta a las 00:00.</li>
+<li><code>/vivienda desalquilar</code> lo deja. Si la alquilas otra vez, la renta empieza de nuevo.</li>
+</ul>
+<h2 id="cuentas">¿Valor o alquiler?</h2>
+<p>Con un piso de 150.000 ₽, entrando todos los días:</p>
+<div class="tabla"><table>
+<tr><th>Días</th><th>Ganando valor (de media)</th><th>Alquilado</th></tr>
+<tr><td>7</td><td>15.750 ₽</td><td>10.500 ₽</td></tr>
+<tr><td>30</td><td>67.500 ₽</td><td>52.500 ₽</td></tr>
+<tr><td>60</td><td>135.000 ₽</td><td>124.200 ₽</td></tr>
+<tr><td>90</td><td>202.500 ₽</td><td>215.100 ₽</td></tr>
+<tr><td>120</td><td>270.000 ₽</td><td>325.350 ₽</td></tr>
+</table></div>
+<p>El alquiler se cobra cada día; el valor, solo al vender. El alquiler adelanta al valor hacia el día 77.</p>
+<h2 id="edificio">Un edificio entero</h2>
+<p><b>Disponible a partir del próximo reinicio del servidor.</b></p>
+<p>Si compras <b>todos los pisos</b> de un edificio, vale más junto que por separado:</p>
+<ul>
+<li>Los alquileres de sus pisos rentan un <b>25 % más</b>.</li>
+<li>Al venderlo entero te llevas una prima: un <b>1 %</b> de lo pagado por cada día que entres teniéndolo completo, hasta un <b>25 %</b>.</li>
+<li>Se vende con <code>/vivienda vender edificio</code>. Si vendes un solo piso, la prima vuelve a cero.</li>
+</ul>
+<p>Los edificios más pequeños tienen 3 pisos y los más altos, 10. Si alguno de los pisos es de antes del 25 de diciembre, no hay prima.</p>
+<h2 id="vender">Vender a la Inmobiliaria</h2>
+<p>Con <code>/vivienda vender</code> recuperas <b>todo lo que pagaste más el valor que haya ganado</b>. Saca antes tus cosas: la vivienda vuelve a quedar como el primer día.</p>
+<p>Si pasas 45 días sin entrar al servidor, se vende sola y el dinero llega a tu cuenta.</p>
+<h2 id="jugadores">Comprar y vender entre jugadores</h2>
+<p><b>Disponible a partir del próximo reinicio del servidor.</b></p>
+<p>El precio lo pones tú y la vivienda se entrega con lo que haya dentro.</p>
+<ol>
+<li>Anúnciala con <code>/vivienda anunciar 200000</code>, o el edificio con <code>/vivienda anunciar edificio 900000</code>.</li>
+<li>Sale en su cartel y en <code>/vivienda mercado</code>. El comprador va hasta allí, escribe <code>/vivienda comprar</code>, mira el precio y confirma.</li>
+<li>Cobras al momento, aunque no estés conectado.</li>
+</ol>
+<p>Al comprar a otro jugador, fíjate en lo que vale: la Inmobiliaria te devolvería ese valor, no lo que hayas pagado de más.</p>
+<h2 id="comandos">Comandos</h2>
+<div class="tabla"><table>
+<tr><th>Comando</th><th>Qué hace</th></tr>
+<tr><td><code>/vivienda info</code></td><td>Tus propiedades y lo que valen</td></tr>
+<tr><td><code>/vivienda libres</code></td><td>Cuántas quedan y desde qué precio</td></tr>
+<tr><td><code>/vivienda mercado</code></td><td>Las que venden otros jugadores</td></tr>
+<tr><td><code>/vivienda comprar</code></td><td>Compra la que tengas delante</td></tr>
+<tr><td><code>/vivienda vender 2</code></td><td>Vende la segunda a la Inmobiliaria</td></tr>
+<tr><td><code>/vivienda alquilar 2</code></td><td>La alquila a un vecino</td></tr>
+<tr><td><code>/vivienda anunciar 200000 2</code></td><td>La pone a la venta para otros jugadores</td></tr>
+<tr><td><code>/vivienda retirar 2</code></td><td>Quita el anuncio</td></tr>
+<tr><td><code>/home 2</code></td><td>Te lleva a la segunda</td></tr>
+</table></div>
+<p>Si estás delante de la vivienda, o solo tienes una, no hace falta decir cuál.</p>
+</div></div>
+
+</main>
+<footer>
+  <p><b>Cobblemon Abramon</b> · el servidor de la comunidad de AbrahamDGamer</p>
+  <p>Servidor de fans sin ánimo de lucro, no afiliado a Nintendo, The Pokémon Company ni Mojang. Sprites de Pokémon: PokéAPI. Datos sacados del propio servidor el 25-12-2026.</p>
+</footer>
+
+</body>
+</html>

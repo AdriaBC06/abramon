@@ -7,9 +7,9 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#14123a">
 <title>Tu casa · Cobblemon Abramon</title>
-<meta name="description" content="Montar una base o comprar vivienda en Cobblemon Abramon: proteger el terreno, precios de las viviendas, invitados, Waystones y Pokémon que trabajan.">
+<meta name="description" content="Montar una base o comprar vivienda en Cobblemon Abramon: proteger el terreno, ganar dinero con el alquiler y la venta, Waystones y Pokémon que trabajan.">
 <meta property="og:title" content="Tu casa · Cobblemon Abramon">
-<meta property="og:description" content="Montar una base o comprar vivienda en Cobblemon Abramon: proteger el terreno, precios de las viviendas, invitados, Waystones y Pokémon que trabajan.">
+<meta property="og:description" content="Montar una base o comprar vivienda en Cobblemon Abramon: proteger el terreno, ganar dinero con el alquiler y la venta, Waystones y Pokémon que trabajan.">
 <meta property="og:image" content="https://adriabc06.github.io/abramon/img/compartir.jpg">
 <link rel="icon" href="img/abra.png">
 <link rel="stylesheet" href="estilo.css?v=ffe38586">
@@ -32,7 +32,7 @@
 <h1>Tu casa</h1>
 <p class="entrada">Puedes hacerte una base donde quieras fuera de la ciudad, comprar una vivienda dentro, o las dos cosas.</p>
 <div class="conindice">
-<nav class="indice" aria-label="En esta página"><a href="#cual">Cuál elegir</a><a href="#base">Una base fuera</a><a href="#proteger">Proteger el terreno</a><a href="#vivienda">Vivienda en la ciudad</a><a href="#invitar">Invitados y visitas</a><a href="#vender">Vender o dejarla</a><a href="#trabajo">Pokémon que trabajan</a><a href="#viajar">Ir y volver</a></nav>
+<nav class="indice" aria-label="En esta página"><a href="#cual">Cuál elegir</a><a href="#base">Una base fuera</a><a href="#proteger">Proteger el terreno</a><a href="#vivienda">Vivienda en la ciudad</a><a href="#ganar">Ganar dinero con ella</a><a href="#trabajo">Pokémon que trabajan</a><a href="#viajar">Ir y volver</a></nav>
 <div class="texto">
 <h2 id="cual">Cuál elegir</h2>
 <div class="tabla"><table>
@@ -56,27 +56,25 @@
 <li>Si pasas un año sin entrar, la protección caduca.</li>
 </ul>
 <h2 id="vivienda">Vivienda en la ciudad</h2>
-<p>Hay más de 570 y solo se puede tener <b>una por jugador</b>:</p>
+<p>Hay más de 570 pisos y casas, desde 150.000 ₽. Se compran en la <b>Inmobiliaria</b> o con <code>/vivienda comprar</code> delante de su cartel, y puedes tener todas las que quieras.</p>
+<h2 id="ganar">Ganar dinero con ella</h2>
+<p>Una vivienda da dinero de dos formas, y eliges una para cada una. En las dos <b>solo cuentan los días que entras</b> al servidor, y se suman a las 00:00, hora de Madrid.</p>
+<h3>Venderla más cara</h3>
+<p>Cada día gana entre un <b>1 y un 2 %</b> de lo que pagaste. Al venderla con <code>/vivienda vender</code> recuperas todo lo que te costó más lo que haya ganado.</p>
+<p>Ejemplo: compras un piso por 150.000 ₽ y entras 30 días. Lo vendes por unos 217.500 ₽ y te quedan <b>67.500 ₽ de ganancia</b>.</p>
+<p>Saca antes tus cosas: al venderla se vacía.</p>
+<h3>Alquilarla</h3>
+<p>Con <code>/vivienda alquilar</code> cobras cada día un <b>1 %</b> de lo que pagaste, y la renta sube un <b>10 %</b> cada 7 días cobrados. Mientras está alquilada no gana valor, pero al venderla sigues recuperando lo que pagaste.</p>
+<p>Ejemplo con el mismo piso: 1.500 ₽ al día la primera semana, 1.650 ₽ la segunda, 1.800 ₽ la tercera… En 30 días son <b>52.500 ₽</b>, que te van llegando a la cuenta. Para dejarlo, <code>/vivienda desalquilar</code>.</p>
+<h3>Cuál conviene</h3>
 <div class="tabla"><table>
-<tr><th>Tipo</th><th>Precio</th></tr>
-<tr><td>Piso</td><td>150.000 ₽, o 225.000 ₽ con vistas a la Torre Aurora</td></tr>
-<tr><td>Casa adosada</td><td>De 290.000 a 530.000 ₽</td></tr>
-<tr><td>Casa con jardín</td><td>450.000 ₽. Solo hay dos</td></tr>
+<tr><th>Piso de 150.000 ₽</th><th>Vendiendo (de media)</th><th>Alquilando</th></tr>
+<tr><td>7 días</td><td>15.750 ₽</td><td>10.500 ₽</td></tr>
+<tr><td>30 días</td><td>67.500 ₽</td><td>52.500 ₽</td></tr>
+<tr><td>90 días</td><td>202.500 ₽</td><td>215.100 ₽</td></tr>
 </table></div>
-<ol>
-<li>Ve a la <b>Inmobiliaria</b>, en la zona de tiendas. Te enseña las libres y te lleva a la puerta de la que quieras ver.</li>
-<li>Cómprala allí mismo o con <code>/vivienda comprar</code> delante de su cartel.</li>
-<li>Dentro puedes poner y quitar lo que quieras. La fachada y la escalera común no se tocan.</li>
-</ol>
-<p>No se pueden usar dentro TNT, lava, fuego, pistones ni Waystones. La <a href="tiendas.html#muebles">Terminal de compras</a> (20.000 ₽) sí, y es muy cómoda: abre todas las tiendas sin salir de casa.</p>
-<h2 id="invitar">Invitados y visitas</h2>
-<ul>
-<li><code>/vivienda invitar jugador</code> le deja construir y abrir cofres. Caben 4 invitados.</li>
-<li><code>/vivienda echar jugador</code> se lo quita.</li>
-<li><code>/vivienda visitas si</code> deja entrar a mirar a todo el mundo, sin tocar nada.</li>
-</ul>
-<h2 id="vender">Vender o dejarla</h2>
-<p>Con <code>/vivienda vender</code> recuperas <b>la mitad</b> de lo que pagaste. Saca antes tus cosas: la vivienda vuelve a quedar como el primer día. Si pasas 45 días sin entrar al servidor, se libera sola y se te devuelve también la mitad.</p>
+<p>Si piensas venderla antes de dos meses y medio, déjala ganar valor. Si la vas a tener más tiempo o quieres cobrar cada día, alquílala.</p>
+<p>Las compradas antes del 25 de diciembre de 2026 no ganan valor ni se alquilan. Edificios enteros, ventas entre jugadores y todos los comandos, en la guía de <a href="guia-viviendas.html">Viviendas</a>.</p>
 <h2 id="trabajo">Pokémon que trabajan</h2>
 <p>Los Pokémon que dejas en un <b>Bloque redil</b> trabajan solos en lo que tienen alrededor, a unos 8 bloques: recogen cultivos, bayas y bonguris, riegan, apagan fuegos y más, según su especie y su tipo. Pon un cofre cerca para que guarden lo que recojan.</p>
 <h2 id="viajar">Ir y volver</h2>
