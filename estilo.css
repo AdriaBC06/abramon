@@ -29,7 +29,7 @@ footer { background: #100e30; color: var(--suave); font-size: 14px; text-align: 
 .boton { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 18px; border-radius: 10px; border: 2px solid var(--borde); background: var(--panel); color: var(--texto); font-weight: 700; text-decoration: none; cursor: pointer; }
 .boton:hover { border-color: var(--oro); } .boton.oro { background: var(--oro); border-color: var(--oro); color: #2a1a00; } .boton.oro:hover { background: #ffd46f; }
 .aviso { background: var(--panel); border: 2px solid var(--borde); border-radius: 12px; padding: 14px 18px; margin: 18px 0; } .aviso p:last-child { margin: 0; }
-.aviso.oro { border-color: var(--oro); }
+.aviso.oro { border-color: var(--oro); } .aviso code { white-space: nowrap; }
 .tabla { overflow-x: auto; margin: 16px 0; border: 2px solid var(--borde); border-radius: 12px; } table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--borde); vertical-align: top; } th { background: var(--panel2); font-weight: 700; } tr:last-child td { border-bottom: 0; }
 td.n, th.n { text-align: right; font-feature-settings: "tnum"; white-space: nowrap; }
@@ -158,6 +158,8 @@ main > .entrada + .puertas { margin-top: 28px; }
 .gim { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 14px; background: var(--panel); border: 2px solid var(--c); border-radius: 14px; padding: 16px; } .gim .num { width: 62px; height: 62px; border-radius: 50%; background: var(--c); display: grid; place-items: center; font-size: 26px; font-weight: 800; text-shadow: 0 2px 2px #0006; }
 .gim h3 { margin: 0 0 6px; font-size: 20px; } .gim p { margin: 6px 0 0; font-size: 15px; } .gim.cerrado { background: none; border-style: dashed; } .gim.cerrado .num { opacity: .55; } .gim .cab2 { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .faq { max-width: 860px; } .faq details { background: var(--panel); border: 2px solid var(--borde); border-radius: 12px; margin: 8px 0; padding: 0 18px; } .faq details[open] { border-color: var(--oro); } .faq summary { padding: 13px 0; font-size: 17px; } .faq details p { margin: 0 0 16px; }
+.faq.ancha { max-width: 1060px; } .faq .maquina summary { display: flex; flex-wrap: wrap; gap: 2px 18px; align-items: baseline; } .maquina summary span { color: var(--suave); font-size: 14px; font-weight: 500; }
+.maquina summary::before { content: "▸"; color: var(--oro); } .maquina[open] summary::before { content: "▾"; } .maquina .tabla { max-height: 60vh; overflow: auto; } .maquina th { position: sticky; top: 0; }
 /* Amistad y romance (web_vecinos.py) */
 .vecinos { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin: 16px 0 34px; }
 .vecino { display: block; color: var(--texto); text-decoration: none; background: var(--panel); border: 2px solid var(--borde); border-radius: 14px; padding: 16px 12px; text-align: center; }
