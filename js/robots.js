@@ -4,7 +4,7 @@ window.visorRobots = async (caja, alElegir) => {
   const RAD = Math.PI / 180;
   const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
   let D;
-  try { const r = await fetch("datos/robots.json?v=791118f5"); if (!r.ok) throw 0; D = await r.json(); }
+  try { const r = await fetch("datos/robots.json?v=8fc8b268"); if (!r.ok) throw 0; D = await r.json(); }
   catch { caja.innerHTML = '<p class="aviso">No se han podido cargar los modelos 3D. Recarga la página.</p>'; return null; }
   if (!caja.isConnected) return null;
   caja.innerHTML = `<div class="v3d"><canvas tabindex="0" role="img"></canvas><button type="button" class="v3g" aria-pressed="true">Girar solo</button></div>

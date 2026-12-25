@@ -13,7 +13,7 @@
 
   let D;
   try {
-    const r = await fetch("datos/pokedex.json?v=791118f5");
+    const r = await fetch("datos/pokedex.json?v=8fc8b268");
     if (!r.ok) throw 0;
     D = await r.json();
   } catch {
@@ -242,7 +242,7 @@
   };
   ruta(true);
   try {
-    const r = await fetch("datos/movimientos.json?v=791118f5");
+    const r = await fetch("datos/movimientos.json?v=8fc8b268");
     if (!r.ok) throw 0;
     M = await r.json();
   } catch { M = { error: true }; }
