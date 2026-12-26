@@ -1,0 +1,8 @@
+{
+"gui.refinedstorage.autocrafting_monitor.state.completed": "Completada",
+"gui.refinedstorage.autocrafting_monitor.state.ready": "Lista",
+"gui.refinedstorage.autocrafting_preview.zoom": "Zoom",
+"gui.refinedstorage.network_transmitter.status.inactive": "Inactivo",
+"gui.refinedstorage.wireless_transmitter.inactive": "Inactivo",
+"text.autoconfig.refinedstorage.option.grid": "Cuadrícula"
+}

@@ -1,0 +1,5 @@
+{
+"exposure_polaroid.configuration.background_color": "Color de fondo",
+"exposure_polaroid.configuration.ui": "Interfaz",
+"gui.exposure_polaroid.camera_controls.zoom.tooltip": "Zoom"
+}
