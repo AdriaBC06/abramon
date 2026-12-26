@@ -12,7 +12,7 @@
 <meta property="og:description" content="Comprar, vender y alquilar viviendas en Cobblemon Abramon: precios, cuánto suben de valor, inquilinos, edificios enteros, venta entre jugadores y /home.">
 <meta property="og:image" content="https://adriabc06.github.io/abramon/img/compartir.jpg">
 <link rel="icon" href="img/abra.png">
-<link rel="stylesheet" href="estilo.css?v=791118f5">
+<link rel="stylesheet" href="estilo.css?v=e039e839">
 </head>
 <body class="">
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -51,7 +51,7 @@
 <ul>
 <li>Puedes poner una <b>Waystone</b> dentro.</li>
 <li>La <a href="tiendas.html#muebles">Terminal de compras</a> (20.000 ₽) abre todas las tiendas sin salir de casa.</li>
-<li><code>/vivienda invitar jugador</code> le deja construir y abrir cofres. Caben 4 invitados por vivienda. <code>/vivienda echar jugador</code> se lo quita.</li>
+<li><code>/vivienda invitar jugador</code> le deja construir y abrir cofres. No hay límite de invitados, y pueden venir a tu puerta con <code>/visitar</code>. <code>/vivienda echar jugador</code> se lo quita.</li>
 <li><code>/vivienda visitas si</code> deja entrar a mirar a todo el mundo, sin tocar nada.</li>
 </ul>
 <h2 id="varias">Tener varias</h2>
@@ -66,9 +66,9 @@
 <p>Un piso de 150.000 ₽ gana entre 1.500 y 3.000 ₽ por día. Con diez días vale unos 172.500 ₽.</p>
 <p>Las compradas antes del 25 de diciembre de 2026 no ganan valor ni se alquilan.</p>
 <h2 id="alquilar">Alquilarla</h2>
-<p>Con <code>/vivienda alquilar</code> se muda un vecino, que se verá dentro a partir del próximo reinicio. Mientras viva ahí cobras una renta y la vivienda no gana valor. Lo que ya había ganado no se pierde.</p>
+<p>Con <code>/vivienda alquilar</code> se muda un vecino, y lo verás dentro. Mientras viva ahí cobras una renta y la vivienda no gana valor. Lo que ya había ganado no se pierde, y cuanto más valga, más renta da.</p>
 <ul>
-<li>El primer día, la renta es el <b>1 %</b> de lo que pagaste: 1.500 ₽ por un piso de 150.000 ₽.</li>
+<li>El primer día, la renta es el <b>1 %</b> de lo que vale en ese momento: 1.500 ₽ por un piso recién comprado de 150.000 ₽, o 2.175 ₽ si ya ha subido a 217.500 ₽.</li>
 <li>Cada 7 días cobrados sube un <b>10 %</b> de la renta inicial: 1.500, 1.650, 1.800…</li>
 <li>Solo se cobran los días que entras. Llega sola a tu cuenta a las 00:00.</li>
 <li><code>/vivienda desalquilar</code> lo deja. Si la alquilas otra vez, la renta empieza de nuevo.</li>
@@ -85,7 +85,6 @@
 </table></div>
 <p>El alquiler se cobra cada día; el valor, solo al vender. El alquiler adelanta al valor hacia el día 77.</p>
 <h2 id="edificio">Un edificio entero</h2>
-<p><b>Disponible a partir del próximo reinicio del servidor.</b></p>
 <p>Si compras <b>todos los pisos</b> de un edificio, vale más junto que por separado:</p>
 <ul>
 <li>Los alquileres de sus pisos rentan un <b>25 % más</b>.</li>
@@ -97,7 +96,6 @@
 <p>Con <code>/vivienda vender</code> recuperas <b>todo lo que pagaste más el valor que haya ganado</b>. Saca antes tus cosas: la vivienda vuelve a quedar como el primer día.</p>
 <p>Si pasas 45 días sin entrar al servidor, se vende sola y el dinero llega a tu cuenta.</p>
 <h2 id="jugadores">Comprar y vender entre jugadores</h2>
-<p><b>Disponible a partir del próximo reinicio del servidor.</b></p>
 <p>El precio lo pones tú y la vivienda se entrega con lo que haya dentro.</p>
 <ol>
 <li>Anúnciala con <code>/vivienda anunciar 200000</code>, o el edificio con <code>/vivienda anunciar edificio 900000</code>.</li>
