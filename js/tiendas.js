@@ -6,7 +6,7 @@
   const num = n => n.toLocaleString("es-ES", { useGrouping: "always" });
   const plural = (n, a, b) => `${n} ${n === 1 ? a : b}`;
   let D;
-  try { const r = await fetch("datos/tiendas.json?v=8fc8b268"); if (!r.ok) throw 0; D = await r.json(); }
+  try { const r = await fetch("datos/tiendas.json?v=e039e839"); if (!r.ok) throw 0; D = await r.json(); }
   catch { $("#tl").innerHTML = "<p>No se han podido cargar las tiendas. Recarga la página.</p>"; return; }
   const T = D.tiendas, porId = Object.fromEntries(T.map(t => [t.id, t]));
   T.forEach(t => { t.b = llano(t.m); t.a.forEach((a, i) => { a.i = i; a.b = llano(a.m); }); });

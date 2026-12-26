@@ -3,7 +3,7 @@
 (async () => {
   const $ = s => document.querySelector(s);
   let D;
-  try { const r = await fetch("datos/personajes.json?v=8fc8b268"); if (!r.ok) throw 0; D = await r.json(); }
+  try { const r = await fetch("datos/personajes.json?v=e039e839"); if (!r.ok) throw 0; D = await r.json(); }
   catch { $("#mt").textContent = "No se ha podido cargar el mapa. Recarga la página."; return; }
   const { mundo, punto, encuadrar, entero } = crearMapa(D.sitios);
   const V = D.vecinos, cartas = Object.fromEntries([...document.querySelectorAll(".vecino")].map(a => [a.hash.slice(1), a]));

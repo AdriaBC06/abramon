@@ -13,7 +13,7 @@
 
   let D;
   try {
-    const r = await fetch("datos/pokedex.json?v=8fc8b268");
+    const r = await fetch("datos/pokedex.json?v=e039e839");
     if (!r.ok) throw 0;
     D = await r.json();
   } catch {
@@ -63,8 +63,18 @@
   $("#f-t").innerHTML += Object.entries(D.tipos).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
   const grupos = ["Superficie", "Agua y costa", "Cuevas", "Nether"];
   $("#f-b").innerHTML += grupos.map(g => `<optgroup label="${g}">` + B.map((b, i) => b[1] === g ? `<option value="${i}">${esc(b[0])}</option>` : "").join("") + "</optgroup>").join("");
-  const sueltan = new Set(F.flatMap(e => e.dr.map(d => d[0])));
-  $("#f-o").innerHTML += D.objetos.map((o, i) => [o, i]).filter(x => sueltan.has(x[1])).sort((a, b) => a[0].localeCompare(b[0], "es")).map(([o, i]) => `<option value="${i}">${esc(o)}</option>`).join("");
+  // lo que suelta cada uno, con su mejor probabilidad; s: esa solo se da en algunos de los sitios donde aparece
+  F.forEach(e => {
+    e.su = new Map(e.dr.map(d => [d[0], { p: d[4] }]));
+    e.ap.forEach(a => (a.d || []).forEach(d => { if (!(e.su.get(d[0])?.p >= d[4])) e.su.set(d[0], { p: d[4], s: 1 }); }));
+  });
+  const sueltan = new Set(F.flatMap(e => [...e.su.keys()])), OB = D.objetos.map(llano);
+  $("#objs").innerHTML = [...new Set([...sueltan].map(i => D.objetos[i]))].sort((a, b) => a.localeCompare(b, "es")).map(o => `<option value="${esc(o)}"></option>`).join("");
+  // objetos que casan con lo escrito: el del nombre exacto o, si no hay, todos los que lo contienen
+  function objetos(t) {
+    const l = [...sueltan], ex = l.filter(i => OB[i] === t);
+    return new Set(ex.length ? ex : l.filter(i => t.split(/\s+/).every(x => OB[i].includes(x))));
+  }
 
   const sprite = (el, i) => { el.style.backgroundPosition = `${-(i % 32) * 96}px ${-Math.floor(i / 32) * 96}px`; };
   const objeto = (el, i) => { el.style.backgroundImage = "url(img/sueltan.webp)"; el.style.backgroundSize = `${24 * 32}px auto`; el.style.backgroundPosition = `${-(i % 24) * 32}px ${-Math.floor(i / 24) * 32}px`; };
@@ -72,19 +82,30 @@
 
   function contar(r) { const v = new Set(); r.lista.forEach(([i, c]) => { if (c && especie(F[i].k)) v.add(F[i].k); }); return v.size; }
   function lista() {
-    const q = llano($("#f-q").value.trim()).replace(/^#/, ""), t = $("#f-t").value, b = $("#f-b").value, o = $("#f-o").value;
+    const q = llano($("#f-q").value.trim()).replace(/^#/, ""), t = $("#f-t").value, b = $("#f-b").value;
+    let o = llano($("#f-o").value.trim()), nom = q;
+    if (!o && q.length > 2 && !F.some(e => e.b.includes(q)) && objetos(q).size) { o = q; nom = ""; }   // un objeto escrito en el buscador de nombres
     let l = reg.lista.map(([i, c]) => ({ e: F[i], c }));
     if (reg.id === "nacional" && (b || o || q)) {   // al buscar, la Nacional enseña también las formas regionales
       l = F.map(e => ({ e, c: e.blk ? 0 : 1 }));
     }
-    l = l.filter(({ e }) => (!q || e.b.includes(q)) && (!t || e.t.includes(t)) && (!estado || (estado === "si") === lotengo(e)));
+    l = l.filter(({ e }) => (!nom || e.b.includes(nom)) && (!t || e.t.includes(t)) && (!estado || (estado === "si") === lotengo(e)));
     if (b !== "") l = l.filter(x => { const a = x.e.ap.filter(a => C[a.s].includes(+b)); if (a.length) x.r = Math.min(...a.map(a => a.b + (a.t === 1 ? 10 : 0))); return a.length; }).sort((x, y) => x.r - y.r);
-    if (o !== "") l = l.filter(x => { const d = x.e.dr.find(d => d[0] === +o); if (d) x.d = d[4]; return d; }).sort((x, y) => y.d - x.d);
+    $("#nota-o").hidden = !o;
+    if (o) {
+      const obs = objetos(o);
+      l.forEach(x => obs.forEach(i => { const s = x.e.su.get(i); if (s && !(x.d?.p >= s.p)) x.d = { ...s, o: obs.size > 1 ? D.objetos[i] : "" }; }));
+      // los que aún no se pueden conseguir, al final
+      l = l.filter(x => x.d).sort((x, y) => !!x.e.blk - !!y.e.blk || y.d.p - x.d.p || x.e.n - y.e.n);
+      const nombres = [...new Set([...obs].map(i => D.objetos[i]))];
+      $("#nota-o").textContent = !obs.size ? "Ningún Pokémon suelta un objeto con ese nombre."
+        : `${l.length} ${l.length === 1 ? "Pokémon suelta" : "Pokémon sueltan"} ${nombres.length === 1 ? nombres[0] : `alguno de estos ${nombres.length} objetos: ${nombres.slice(0, 6).join(", ")}${nombres.length > 6 ? "…" : ""}`}${reg.id === "nacional" ? "" : ` en ${reg.nombre}`}. De más a menos probable, por combate ganado.`;
+    }
     return l;
   }
   function tarjeta({ e, c, r, d }) {
     const cl = ["pk", lotengo(e) && "si", !c && !e.blk && reg.total && "no", e.esp ? "esp" : e.blk && "blk", abierta === e && "act"].filter(Boolean).join(" ");
-    const ex = d !== undefined ? pct(d) : r !== undefined ? (r >= 10 ? RAR[r - 10] + ", Poké Snack" : RAR[r]) : e.esp ? ESP[e.esp] : e.blk || "";
+    const ex = d ? (d.o ? d.o + " · " : "") + pct(d.p) + (d.s ? " en algunos sitios" : "") + (e.blk && !e.esp ? " · no disponible" : "") : r !== undefined ? (r >= 10 ? RAR[r - 10] + ", Poké Snack" : RAR[r]) : e.esp ? ESP[e.esp] : e.blk || "";
     return `<div class="${cl}" data-c="${e.c}"><button class="bola" type="button" aria-pressed="${lotengo(e)}" aria-label="Tengo a ${esc(e.nom)}">${BOLA}</button>`
       + `<a href="#${reg.id}/${e.c}"><span class="nu">${String(e.n).padStart(4, "0")}</span><span class="sp" data-sp="${e.i}"></span><span class="no2">${esc(e.m)}</span>`
       + (e.m2 ? `<span class="fo">${esc(e.m2)}</span>` : "") + (ex ? `<span class="ex">${esc(ex)}</span>` : "")
@@ -129,7 +150,7 @@
     const boton = v => `<button type="button" data-bio="${v}" title="Ver quién más aparece aquí">${esc(B[v][0])}</button>`;
     return l.slice(0, max).map(boton).join("") + (l.length > max ? `<button type="button" class="mas" data-mas="${i}">y ${l.length - max} más</button>` : "") + fin;
   }
-  const drops = l => l.map(([o, base, a, b, p]) => `<div class="drop"><span class="ob" data-ob="${o}"></span><span>${esc(D.objetos[o])}<small>${b > 1 ? (a === b ? `${a} unidades` : `de ${a} a ${b} unidades`) : "1 unidad"}</small></span><b>${pct(p)}</b><span class="barra"><i data-w="${Math.max(p, 1)}"></i></span></div>`).join("");
+  const drops = l => l.map(([o, base, a, b, p]) => `<div class="drop"><span class="ob" data-ob="${o}"></span><span><button type="button" class="obj" data-obj="${o}" title="Ver qué Pokémon lo sueltan">${esc(D.objetos[o])}</button><small>${b > 1 ? (a === b ? `${a} unidades` : `de ${a} a ${b} unidades`) : "1 unidad"}</small></span><b>${pct(p)}</b><span class="barra"><i data-w="${Math.max(p, 1)}"></i></span></div>`).join("");
   const mayus = s => s ? s[0].toUpperCase() + s.slice(1) : s;
   function aparicion(a) {
     const nv = a.lv ? (a.lv[0] === a.lv[1] ? `nivel ${a.lv[0]}` : `niveles ${a.lv[0]}–${a.lv[1]}`) : "";
@@ -223,13 +244,14 @@
     if (t.classList.contains("marcar")) marcar(abierta);
     else if (t.classList.contains("cerrar")) cerrar();
     else if (t.dataset.mas) t.parentNode.innerHTML = biomas(+t.dataset.mas, 999);
-    else if (t.dataset.bio) { $("#f-b").value = t.dataset.bio; $("#f-q").value = ""; pintarLista(); if (movil.matches) cerrar(); $("#lista").scrollIntoView({ block: "start" }); }
+    else if (t.dataset.obj) { $("#f-o").value = D.objetos[t.dataset.obj]; $("#f-q").value = $("#f-b").value = ""; pintarLista(); if (movil.matches) cerrar(); $("#nota-o").scrollIntoView({ block: "start" }); }
+    else if (t.dataset.bio) { $("#f-b").value = t.dataset.bio; $("#f-q").value = $("#f-o").value = ""; pintarLista(); if (movil.matches) cerrar(); $("#lista").scrollIntoView({ block: "start" }); }
   };
   $("#ficha").onchange = ev => { if (ev.target.id === "mov-f") { forma = +ev.target.value; $("#movs").innerHTML = movimientos(abierta); $("#mov-f").focus(); } };
   $("#ficha").addEventListener("toggle", ev => { const k = ev.target.dataset.mov; if (k) { verMov[k] = ev.target.open; guardar("abramon-mov-" + k, ev.target.open ? "1" : "0"); } }, true);
   let espera;
-  $("#f-q").oninput = () => { clearTimeout(espera); espera = setTimeout(pintarLista, 120); };
-  for (const s of ["#f-t", "#f-b", "#f-o"]) $(s).onchange = pintarLista;
+  $("#f-q").oninput = $("#f-o").oninput = () => { clearTimeout(espera); espera = setTimeout(pintarLista, 120); };
+  for (const s of ["#f-t", "#f-b"]) $(s).onchange = pintarLista;
   $("#f-e").onclick = ev => { const b = ev.target.closest("button"); if (!b) return; estado = b.dataset.e; document.querySelectorAll("#f-e button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintarLista(); };
   // ---- copia de la lista
   $("#copia").onclick = () => { $("#dlg-t").value = [...tengo].join(","); $("#dlg-m").textContent = `${tengo.size} registrados.`; $("#dlg").showModal(); };
@@ -242,7 +264,7 @@
   };
   ruta(true);
   try {
-    const r = await fetch("datos/movimientos.json?v=8fc8b268");
+    const r = await fetch("datos/movimientos.json?v=e039e839");
     if (!r.ok) throw 0;
     M = await r.json();
   } catch { M = { error: true }; }
