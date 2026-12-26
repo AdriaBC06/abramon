@@ -172,3 +172,8 @@ main > .entrada + .puertas { margin-top: 28px; }
 .cara { width: 24px; height: 24px; border: 2px solid #1a1238; background: #cfc8f2 -10px 0 / 40px 80px no-repeat; image-rendering: pixelated; z-index: 2; } .mundo .cara { border-radius: 5px; } .cara:hover { border-color: var(--oro); z-index: 3; }
 .elegida .cara:not(.on) { opacity: .45; } .cara.on { width: 48px; height: 48px; background-size: 88px 176px; background-position: -22px 0; border: 2px solid #fff; box-shadow: 0 0 0 3px #1a1238, 0 0 0 7px #ff3d57; z-index: 4; }
 @media (max-width: 940px) { .cara:not(.on) { width: 16px; height: 16px; border-width: 1px; background-size: 28px 56px; background-position: -7px 0; } }
+.con { display: block; font-size: 12.5px; font-weight: 700; color: var(--texto); } .con::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--c); margin-right: 5px; } td .con { font-size: 15px; }
+/* colores de concursos.json; en clases porque la web no admite estilos en línea */
+.c0 { --c: #F2683C; } .c1 { --c: #5B8DEF; } .c2 { --c: #FF8AC4; } .c3 { --c: #4FBF67; } .c4 { --c: #F2C335; }
+.busca { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 8px; margin: 14px 0; } .busca .campo { background: #0d0b2a; border-color: var(--borde); } .busca.una { grid-template-columns: 1fr; } @media (max-width: 620px) { .busca { grid-template-columns: 1fr; } }
+#bmov .tabla { max-height: 60vh; overflow: auto; } .baya th { width: 38%; text-align: left; } .baya { scroll-margin-top: 84px; }
