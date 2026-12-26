@@ -1,0 +1,8 @@
+{
+  "species": "cobblemon:sudowoodo",
+  "order": 1,
+  "variations": [
+    {"aspects": ["aether"], "texture": "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo-aether.png", "layers": []},
+    {"aspects": ["aether", "shiny"], "texture": "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny-aether.png"}
+  ]
+}
