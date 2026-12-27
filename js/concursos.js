@@ -3,7 +3,7 @@
   const caja = document.querySelector("#bmov"), f = caja.querySelector("form"), res = caja.querySelector("#bres");
   const esc = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`), llano = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   let d;
-  try { const r = await fetch("datos/movimientos.json?v=7c029d24"); if (!r.ok) throw 0; d = await r.json(); }
+  try { const r = await fetch("datos/movimientos.json?v=453ba624"); if (!r.ok) throw 0; d = await r.json(); }
   catch { res.innerHTML = "<p>No se ha podido cargar el buscador. Tienes la lista completa debajo.</p>"; return; }
   d.concurso.forEach((c, i) => f.cat.add(new Option(c, i)));
   Object.entries(d.tipos).filter(([t]) => d.movs.some(m => m[1] === t)).sort((a, b) => a[1].localeCompare(b[1], "es")).forEach(([t, n]) => f.tipo.add(new Option(n, t)));
