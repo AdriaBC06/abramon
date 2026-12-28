@@ -1,0 +1,20 @@
+{
+"gui.refinedstorage.autocrafting_monitor.state.completed": "Completada",
+"gui.refinedstorage.autocrafting_monitor.state.ready": "Lista",
+"gui.refinedstorage.autocrafting_preview.zoom": "Zoom",
+"gui.refinedstorage.crafting_grid.press_shift_cmd_to_only_show_items_used_in_crafting": "Pulsa MAYÚS + CMD para mostrar solo los objetos de la receta.",
+"gui.refinedstorage.grid.cmd_click_to_autocraft": "CMD + clic para fabricar automáticamente",
+"gui.refinedstorage.grid.view_type.stored": "Almacenado",
+"gui.refinedstorage.network_transmitter.status.inactive": "Inactivo",
+"gui.refinedstorage.priority.storage_help.alt_click_to_modify_extract_priority": "Pulsa ALT + clic para cambiar la prioridad de extracción.",
+"gui.refinedstorage.priority.storage_help.click_to_modify_insert_extract_priority": "Haz clic para cambiar la prioridad de inserción/extracción.",
+"gui.refinedstorage.priority.storage_help.cmd_click_to_modify_insert_priority": "Pulsa CMD + clic para cambiar la prioridad de inserción.",
+"gui.refinedstorage.priority.storage_help.ctrl_click_to_modify_insert_priority": "Pulsa CTRL + clic para cambiar la prioridad de inserción.",
+"gui.refinedstorage.wireless_transmitter.inactive": "Inactivo",
+"item.refinedstorage.controller.not_needed_because_energy_is_not_required": "Refined Storage está configurado para funcionar sin energía. Este dispositivo no hace falta y no tendrá ningún efecto: solo se muestra como información.",
+"item.refinedstorage.regulator_upgrade.cleared_configuration": "Configuración borrada.",
+"text.autoconfig.refinedstorage.option.debug": "Depuración",
+"text.autoconfig.refinedstorage.option.grid": "Cuadrícula",
+"text.autoconfig.refinedstorage.option.requireEnergy": "Requerir energía",
+"text.autoconfig.refinedstorage.option.requireEnergy.tooltip": "Si las redes y los objetos necesitan energía para funcionar. En false, las redes no necesitan un controlador."
+}

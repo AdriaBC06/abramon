@@ -1,0 +1,23 @@
+{
+"config.cumulus_menus.client.menu.active_menu": "Elige la pantalla de título activa",
+"config.cumulus_menus.client.menu.active_menu.tooltip": "Elige la pantalla de título activa",
+"config.cumulus_menus.client.menu.enable_menu_api": "Determina si la API de menús está activada",
+"config.cumulus_menus.client.menu.enable_menu_api.tooltip": "Determina si la API de menús está activada",
+"config.cumulus_menus.client.menu.enable_menu_list_button": "Añade un botón arriba a la derecha del menú principal que abre la selección de menú",
+"config.cumulus_menus.client.menu.enable_menu_list_button.tooltip": "Añade un botón arriba a la derecha del menú principal que abre la selección de menú",
+"cumulus_menus.configuration.Menu": "Menú",
+"cumulus_menus.configuration.Menu.button": "Opciones",
+"cumulus_menus.configuration.Menu.tooltip": "Opciones de los menús",
+"cumulus_menus.configuration.section.cumulus.menus.client.toml": "Ajustes del cliente",
+"cumulus_menus.configuration.section.cumulus.menus.client.toml.title": "Configuración del cliente de Cumulus",
+"cumulus_menus.configuration.title": "Configuración de Cumulus",
+"cumulus_menus.menu_title.minecraft": "Minecraft",
+"cumulus_menus.world_preview.toast.description": "Espera antes de cambiar la vista previa del mundo",
+"cumulus_menus.world_preview.toast.title": "El servidor sigue guardando",
+"gui.cumulus_menus.button.menu_launch": "Abrir menú",
+"gui.cumulus_menus.button.menu_list": "Lista de menús",
+"gui.cumulus_menus.menu.load": "Carga rápida",
+"gui.cumulus_menus.menu.preview": "Mostrar mundo",
+"gui.cumulus_menus.title.menu_selection": "Elige un menú principal",
+"pack.cumulus_menus.mod.description": "Recursos de Cumulus"
+}

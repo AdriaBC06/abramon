@@ -1,0 +1,112 @@
+{
+  "portraitScale": 1.53,
+  "portraitTranslation": [
+    -1.83,
+    2.45,
+    0
+  ],
+  "profileScale": 0.3,
+  "profileTranslation": [
+    0,
+    1.26,
+    0
+  ],
+  "animations": {},
+  "poses": {
+    "mount-jump": {
+      "poseTypes": [
+        "STAND",
+        "WALK"
+      ],
+      "isBattle": false,
+      "condition": "q.has_entity ? q.in_air && q.is_ridden : 0.0",
+      "transformTicks": 3,
+      "transformToTicks": 3,
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'ride_jump')"
+      ]
+    },
+    "mount-run": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "isBattle": false,
+      "condition": "q.has_entity ? !q.in_air && q.is_sprinting && q.is_ridden : 0.0",
+      "transformTicks": 5,
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'ground_run')"
+      ]
+    },
+    "battle-standing": {
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "WALK"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'battle_idle')"
+      ]
+    },
+    "standing": {
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'ground_idle')"
+      ],
+      "condition": "q.has_entity ? !(q.in_air && q.is_ridden) : 1.0"
+    },
+    "walking": {
+      "transformTicks": 8,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'ground_walk')"
+      ],
+      "condition": "!(q.in_air && q.is_ridden) && !(q.is_sprinting && q.is_ridden)"
+    },
+    "hover": {
+      "transformTicks": 5,
+      "poseTypes": [
+        "HOVER",
+        "FLOAT"
+      ],
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'ground_idle')"
+      ]
+    },
+    "fly": {
+      "transformTicks": 5,
+      "poseTypes": [
+        "FLY"
+      ],
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'ground_run')"
+      ]
+    },
+    "swim": {
+      "transformTicks": 8,
+      "poseTypes": [
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('neck')",
+        "q.bedrock('solgaleo', 'ground_walk')"
+      ]
+    }
+  }
+}
