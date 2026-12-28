@@ -7,13 +7,13 @@
   const pct = p => (p >= 99.95 ? "100" : p >= 10 ? p.toFixed(0) : p >= 1 ? p.toFixed(1) : p.toFixed(2)).replace(".", ",") + " %";
   const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch { /* sin almacenamiento */ } };
   const leer = k => { try { return localStorage.getItem(k); } catch { return null; } };
-  const ESP = { h: "Historia", e: "Evento" };
+  const ESP = { h: "Historia", e: "Evento", p: "Secreto" };
   const RAR = ["Común", "Poco común", "Raro", "Ultra raro", "Alfa"];
   const BOLA = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle class="w" cx="12" cy="12" r="10" fill="none"/><path class="r" d="M2 12a10 10 0 0 1 20 0z"/><g fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h7m6 0h7"/><circle cx="12" cy="12" r="3"/></g></svg>';
 
   let D;
   try {
-    const r = await fetch("datos/pokedex.json?v=453ba624");
+    const r = await fetch("datos/pokedex.json?v=fc3bfb98");
     if (!r.ok) throw 0;
     D = await r.json();
   } catch {
@@ -197,12 +197,12 @@
     const nom = ["PS", "Ataque", "Defensa", "At. esp.", "Def. esp.", "Velocidad"], ml = e.ml;
     z.innerHTML = `<div class="top"><div class="marco"><span class="sp" data-sp="${e.i}"></span></div><div><span class="suave">N.º ${String(e.n).padStart(4, "0")}</span><h2 tabindex="-1">${esc(e.nom)}</h2><div class="tipos">${e.t.map(t => `<span class="tipo t-${t}">${esc(D.tipos[t])}</span>`).join("")}</div>`
       + `<button type="button" class="boton marcar" aria-pressed="${lotengo(e)}">${lotengo(e) ? "Lo tienes" : "Marcar como capturado"}</button></div><button type="button" class="cerrar" aria-label="Cerrar la ficha">×</button></div><div class="cu">`
-      + (e.esp ? `<div class="aviso oro"><b>${ESP[e.esp]}.</b> ${e.esp === "h" ? "Se ha dado en la historia del servidor." : "Se dio en un evento del servidor."}</div>` : e.blk ? `<div class="aviso oro"><b>${esc(e.blk)}.</b> Bloqueado de momento: no aparece ni se puede conseguir en el servidor.</div>` : "")
+      + (e.esp ? `<div class="aviso oro"><b>${ESP[e.esp]}.</b> ${e.esp === "h" ? "Se ha dado en la historia del servidor." : e.esp === "p" ? "Se puede conseguir, pero cómo te toca descubrirlo a ti." : "Se ha dado en un evento o en una misión por tiempo limitado."}</div>` : e.blk ? `<div class="aviso oro"><b>${esc(e.blk)}.</b> Bloqueado de momento: no aparece ni se puede conseguir en el servidor.</div>` : "")
       + (e.igual ? `<p class="aviso">Por fuera es igual que ${esc(e.m)}. Cambia en qué evoluciona: guarda su origen.</p>` : "")
       + (e.dt ? `<p>${esc(e.dt)}</p>` : "")
       + "<h3>Dónde encontrarlo</h3>"
       + (e.co.length ? `<ul>${e.co.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "")
-      + (N.length ? bloque("", N, true) : e.blk && !e.esp ? "<p>Hoy no aparece.</p>" : e.esp ? "<p>No aparece salvaje.</p>" : "<p>No aparece salvaje por su cuenta" + (S.length || A.length ? " (mira abajo)." : e.pr.length ? ": se consigue evolucionando." : ".") + "</p>")
+      + (N.length ? bloque("", N, true) : e.blk && !e.esp ? "<p>Hoy no aparece.</p>" : e.esp ? (e.esp === "p" ? "<p>En la ciudad y sus alrededores no lo verás.</p>" : "<p>No aparece salvaje.</p>") : "<p>No aparece salvaje por su cuenta" + (S.length || A.length ? " (mira abajo)." : e.pr.length ? ": se consigue evolucionando." : ".") + "</p>")
       + bloque("Con Poké Snack", S) + bloque("Alfa, los grandes y fuertes", A)
       + "<h3>Qué suelta al derrotarlo</h3>" + (e.dr.length ? drops(e.dr) + '<p class="suave">Probabilidad de que caiga al menos uno en cada combate ganado.</p>' : "<p>No suelta nada.</p>")
       + (e.pr.length || e.ev.length ? "<h3>Evolución</h3>" + e.pr.map(i => enlace(F[i], "Evoluciona a " + esc(e.m) + ": " + F[i].ev.filter(v => v[0] === e.id).slice(0, 2).map(v => evoTxt(v[1], v[2])).join(" · o "))).join("")
@@ -264,7 +264,7 @@
   };
   ruta(true);
   try {
-    const r = await fetch("datos/movimientos.json?v=453ba624");
+    const r = await fetch("datos/movimientos.json?v=fc3bfb98");
     if (!r.ok) throw 0;
     M = await r.json();
   } catch { M = { error: true }; }
